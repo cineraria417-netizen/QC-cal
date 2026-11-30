@@ -1,0 +1,888 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#FAF8FF">
+<title>경기권 품질관리 정규직 채용 달력 · 2026.11~12</title>
+<style>
+  :root{
+    --lilac:#8B6CE8; --lilac-2:#A78BFA; --soft:#F4F0FF; --cream:#FAF8FF;
+    --ink:#1E1B2E; --muted:#6B6786; --line:#E9E4F7;
+    --any:#2F9E8F; --fresh:#5B7FDB; --exp:#D0834A; --red:#D2435B;
+    --any-bg:#E7F5F1; --fresh-bg:#EAF0FC; --exp-bg:#FCEFE4;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  html,body{margin:0;padding:0}
+  body{
+    font-family:'Pretendard','Pretendard Variable',-apple-system,BlinkMacSystemFont,'Apple SD Gothic Neo','Noto Sans KR','Malgun Gothic',system-ui,sans-serif;
+    color:var(--ink);
+    background:
+      radial-gradient(1100px 560px at 6% -6%, #EDE6FF 0%, rgba(237,230,255,0) 62%),
+      radial-gradient(820px 480px at 102% -2%, #FFF0F5 0%, rgba(255,240,245,0) 58%),
+      var(--cream);
+    min-height:100vh;-webkit-font-smoothing:antialiased;-webkit-text-size-adjust:100%;overflow-x:hidden;
+  }
+  button{font:inherit;color:inherit}
+  a{color:inherit}
+  .wrap{max-width:1100px;margin:0 auto;padding:16px 16px 64px}
+
+  /* ---------- header ---------- */
+  .top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:4px 0 14px}
+  .brand{display:flex;align-items:center;gap:12px;min-width:0}
+  .mark{
+    width:46px;height:46px;flex:0 0 46px;border-radius:15px;
+    background:linear-gradient(145deg,#B49BFB,#8B6CE8 62%,#7657D8);color:#fff;
+    display:grid;place-items:center;font-size:22px;font-weight:800;
+    box-shadow:0 10px 24px rgba(139,108,232,.32);letter-spacing:-.02em
+  }
+  h1{font-size:19px;margin:0;letter-spacing:-.03em;line-height:1.28}
+  .sub{font-size:12px;color:var(--muted);margin-top:3px;line-height:1.5}
+  .pill-live{
+    display:inline-flex;align-items:center;gap:7px;background:#fff;border:1px solid var(--line);
+    border-radius:999px;padding:7px 13px;font-size:11.5px;font-weight:700;color:var(--muted);
+    box-shadow:0 6px 18px -12px rgba(30,27,46,.4)
+  }
+  .dot-live{width:7px;height:7px;border-radius:50%;background:#38B48B;box-shadow:0 0 0 4px rgba(56,180,139,.16);animation:breathe 2.6s ease-in-out infinite}
+  @keyframes breathe{0%,100%{opacity:1}50%{opacity:.45}}
+
+  /* ---------- next up ---------- */
+  .nextup{
+    display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+    background:linear-gradient(120deg,#FFF6F7,#FFF9F2);border:1px solid #F6DDE2;
+    border-radius:16px;padding:11px 14px;margin-bottom:12px;font-size:12.5px;line-height:1.5
+  }
+  .nextup .npico{font-size:16px}
+  .nextup b{color:#B33A50}
+  .nextup .np{font-weight:800;color:#3B3651}
+  .nextup .npbtn{
+    margin-left:auto;border:1px solid #F0C9D1;background:#fff;border-radius:10px;padding:6px 10px;
+    font-size:11.5px;font-weight:800;color:#B33A50;cursor:pointer
+  }
+
+  /* ---------- stats ---------- */
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:16px;padding:11px 13px;position:relative;overflow:hidden}
+  .stat::after{content:'';position:absolute;right:-30px;bottom:-46px;width:96px;height:96px;border-radius:50%;background:linear-gradient(160deg,var(--soft),#FDF7FF)}
+  .stat span{font-size:10.5px;font-weight:800;color:var(--muted);letter-spacing:.01em;position:relative;z-index:1}
+  .stat b{display:block;font-size:21px;font-weight:800;letter-spacing:-.04em;margin-top:4px;line-height:1.15;position:relative;z-index:1}
+  .stat em{font-style:normal;font-size:11px;font-weight:700;color:var(--muted);margin-left:2px}
+  .stat.hot b{color:var(--red)}
+
+  /* ---------- controls ---------- */
+  .controls{
+    position:sticky;top:0;z-index:20;padding:9px 0 8px;margin-bottom:10px;
+    background:rgba(250,248,255,.9);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid rgba(233,228,247,.9)
+  }
+  .crow{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+  .seg{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px;overflow-x:auto;scrollbar-width:none;max-width:100%}
+  .seg::-webkit-scrollbar{display:none}
+  .seg button{
+    border:0;background:transparent;border-radius:9px;padding:7px 10px;font-size:12px;font-weight:800;
+    color:#6B6786;cursor:pointer;white-space:nowrap;transition:.14s
+  }
+  .seg button b{font-size:10px;font-weight:800;color:#A9A3BF;margin-left:3px}
+  .seg button:hover{background:#F7F4FE}
+  .seg button.on{background:var(--lilac);color:#fff;box-shadow:0 8px 16px -10px rgba(139,108,232,.95)}
+  .seg button.on b{color:#EFE9FF}
+  .search{
+    display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);
+    border-radius:12px;padding:8px 12px;flex:1 1 190px;min-width:150px;transition:.16s
+  }
+  .search:focus-within{border-color:#C9B8F5;box-shadow:0 0 0 4px rgba(139,108,232,.1)}
+  .search svg{flex:0 0 14px;opacity:.45}
+  .search input{border:0;outline:0;background:none;font:inherit;font-size:13px;width:100%;color:var(--ink)}
+  .search input::placeholder{color:#A9A3BF}
+  .view{display:flex;gap:4px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:4px;flex:0 0 auto}
+  .view button{border:0;background:transparent;border-radius:9px;padding:7px 11px;font-size:12px;font-weight:800;color:#6B6786;cursor:pointer;white-space:nowrap}
+  .view button.on{background:var(--ink);color:#fff}
+  .resultline{font-size:11.5px;color:#9A93B8;margin-top:7px;padding-left:2px}
+  .resultline b{color:#5D5878}
+  .key{display:flex;flex-wrap:wrap;gap:5px 12px;margin-top:7px;padding-left:2px;font-size:10.5px;font-weight:700;color:#8B84A8}
+  .key i{display:inline-block;width:8px;height:8px;border-radius:3px;margin-right:4px;vertical-align:-.5px}
+  .key .k-any i{background:var(--any)} .key .k-fresh i{background:var(--fresh)}
+  .key .k-exp i{background:var(--exp)} .key .k-soon i{background:var(--red)}
+
+  /* ---------- calendar ---------- */
+  .calwrap{background:#fff;border:1px solid var(--line);border-radius:20px;padding:10px 10px 12px;box-shadow:0 20px 46px -40px rgba(30,27,46,.7)}
+  .calhead{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px;margin-bottom:5px}
+  .calhead div{text-align:center;font-size:10.5px;font-weight:800;color:#9A93B8;padding:3px 0;letter-spacing:.02em}
+  .calhead div:first-child{color:#D2435B}
+  .calhead div:last-child{color:#3B6FD4}
+  .cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:5px}
+  .day{
+    position:relative;min-height:96px;border:1px solid var(--line);border-radius:13px;background:#fff;
+    padding:5px;display:flex;flex-direction:column;gap:4px;cursor:pointer;text-align:left;
+    -webkit-appearance:none;appearance:none;
+    overflow:hidden;transition:border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+    -webkit-tap-highlight-color:transparent
+  }
+  .day:hover{border-color:#D6CAF5;box-shadow:0 12px 24px -18px rgba(70,50,150,.65);transform:translateY(-1px)}
+  .day:focus-visible{outline:2px solid var(--lilac);outline-offset:1px}
+  .day.empty{background:#FCFBFF;border-style:dashed;cursor:default}
+  .day.empty:hover{border-color:var(--line);box-shadow:none;transform:none}
+  .day.past{background:#FDFDFF;color:#B4AFC6}
+  .day.today{border-color:var(--lilac);box-shadow:0 0 0 2px rgba(139,108,232,.16);background:linear-gradient(180deg,#FBF8FF,#fff)}
+  .day.soon{border-color:#F3C3CB;background:linear-gradient(180deg,#FFF9FA,#fff)}
+  .dnum{font-size:12.5px;font-weight:800;letter-spacing:-.02em;display:flex;align-items:center;gap:4px;flex-wrap:wrap}
+  .day.today .dnum{color:var(--lilac)}
+  .dnum .mo{font-size:9px;font-weight:800;color:#8B84A8;background:#F3F0FB;border-radius:5px;padding:1px 4px}
+  .dnum .urg{font-size:8.5px;font-weight:800;color:#fff;background:var(--red);border-radius:5px;padding:1px 4px;letter-spacing:-.01em}
+  .tags{display:flex;flex-direction:column;gap:2px;min-width:0}
+  .tag{
+    display:flex;align-items:center;font-size:9.5px;font-weight:800;border-radius:5px;padding:2px 4px;
+    white-space:nowrap;overflow:hidden;border-left:2.5px solid #C9C2E4;background:#F6F4FC;color:#5D5878;min-width:0
+  }
+  .tag .nm{overflow:hidden;text-overflow:ellipsis;min-width:0}
+  .tag.any{background:var(--any-bg);color:#1C6F64;border-left-color:var(--any)}
+  .tag.fresh{background:var(--fresh-bg);color:#2C4E9E;border-left-color:var(--fresh)}
+  .tag.exp{background:var(--exp-bg);color:#8E5620;border-left-color:var(--exp)}
+  .tag.more{background:#F3F1FB;color:#6B6786;border-left-color:#C9C2E4;justify-content:center}
+  .tag.done{opacity:.55;text-decoration:line-through;text-decoration-color:#A9A3BF}
+  .mcount{display:none}
+
+  /* ---------- list view ---------- */
+  .group{margin-bottom:16px}
+  .ghead{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;margin:0 0 8px 2px}
+  .ghead h3{font-size:13.5px;margin:0;letter-spacing:-.02em}
+  .ghead span{font-size:11px;font-weight:800;color:#9A93B8}
+
+  /* ---------- job card ---------- */
+  .job{
+    background:#fff;border:1px solid var(--line);border-left:4px solid var(--c,#C9C2E4);
+    border-radius:16px;padding:13px 14px;margin-bottom:9px
+  }
+  .job.t-any{--c:var(--any)} .job.t-fresh{--c:var(--fresh)} .job.t-exp{--c:var(--exp)}
+  .job.applied{background:linear-gradient(180deg,#fff,#F7FDFA);border-color:#CFE9DE;border-left-color:#38B48B}
+  .jh{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-bottom:6px}
+  .pill{font-size:10px;font-weight:800;border-radius:999px;padding:3px 8px;letter-spacing:-.01em}
+  .pill.any{background:var(--any-bg);color:#1C6F64}
+  .pill.fresh{background:var(--fresh-bg);color:#2C4E9E}
+  .pill.exp{background:var(--exp-bg);color:#8E5620}
+  .pill.warn{background:#FDECEC;color:#BE5454}
+  .pill.dday{background:#F4F0FF;color:#6A4ED2}
+  .pill.dday.hot{background:#FDECEC;color:#BE5454}
+  .src{margin-left:auto;font-size:10px;font-weight:800;color:#A29BBE}
+  .job h4{margin:0 0 3px;font-size:15px;letter-spacing:-.025em;line-height:1.35;display:flex;align-items:center;gap:6px;flex-wrap:wrap;word-break:keep-all}
+  .applied-tag{display:none;font-size:9.5px;font-weight:800;color:#23825E;background:#E8F7F0;border-radius:999px;padding:2px 7px}
+  .job.applied .applied-tag{display:inline-block}
+  .job .role{margin:0;font-size:12.5px;color:#5D5878;line-height:1.5;word-break:keep-all}
+  .meta{display:flex;flex-wrap:wrap;gap:4px 14px;margin:9px 0 0}
+  .meta div{display:flex;gap:5px;font-size:11.5px}
+  .meta dt{color:#A29BBE;font-weight:700;margin:0}
+  .meta dd{margin:0;color:#3B3651;font-weight:600}
+  .note{margin:9px 0 0;font-size:11px;color:#8B84A8;line-height:1.6;background:#FBFAFF;border-radius:9px;padding:6px 9px}
+  .ja{display:flex;gap:7px;margin-top:11px;flex-wrap:wrap}
+  .btn{
+    border:1px solid var(--line);background:#fff;border-radius:11px;padding:8px 12px;font-size:12px;
+    font-weight:800;cursor:pointer;color:#5D5878;text-decoration:none;display:inline-flex;align-items:center;
+    gap:5px;transition:.14s
+  }
+  .btn:hover{background:#F7F4FE}
+  .btn.primary{background:var(--lilac);border-color:var(--lilac);color:#fff}
+  .btn.primary:hover{background:#7C5DDD}
+  .btn.on{background:#E8F7F0;border-color:#C9E7DA;color:#23825E}
+  .btn.ghost{color:#A9A3BF;background:#FBFAFF;cursor:default}
+  .btn.ghost:hover{background:#FBFAFF}
+
+  .sec{margin-top:22px}
+  .sec h2{font-size:15px;margin:0 0 4px;letter-spacing:-.02em;display:flex;align-items:center;gap:7px}
+  .sec h2 b{font-size:11.5px;font-weight:800;color:var(--lilac);background:var(--soft);border-radius:999px;padding:2px 8px}
+  .sec .desc{margin:0 0 10px;font-size:11.5px;color:var(--muted);line-height:1.6}
+  .empty{text-align:center;padding:34px 12px;color:#9A93B8;font-size:12.5px;background:#fff;border:1px dashed var(--line);border-radius:16px}
+
+  footer{margin-top:26px;font-size:11px;color:#A9A3BF;line-height:1.85;text-align:center}
+  footer b{color:#8B84A8}
+
+  /* ---------- modal ---------- */
+  .modal{
+    position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;
+    background:rgba(24,20,40,.44);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);padding:16px
+  }
+  .modal.open{display:flex;animation:fadein .16s ease}
+  @keyframes fadein{from{opacity:0}to{opacity:1}}
+  .sheet{
+    background:#fff;border-radius:24px;width:100%;max-width:560px;max-height:88vh;overflow:auto;
+    box-shadow:0 40px 90px -30px rgba(20,14,45,.6);position:relative;animation:rise .22s cubic-bezier(.2,.8,.3,1)
+  }
+  @keyframes rise{from{transform:translateY(16px);opacity:.6}to{transform:none;opacity:1}}
+  .sheet-top{
+    padding:18px 20px 13px;border-bottom:1px solid #F1EDFA;position:sticky;top:0;z-index:2;
+    background:linear-gradient(180deg,#FCFAFF,#fff)
+  }
+  .sheet-top .slabel{font-size:10.5px;font-weight:800;color:#9A93B8;letter-spacing:.06em;text-transform:uppercase;margin-bottom:6px}
+  .sheet-top h3{margin:0;font-size:18px;letter-spacing:-.03em;line-height:1.35;padding-right:34px;word-break:keep-all}
+  .sheet-top .ssub{margin:6px 0 0;font-size:12px;color:#8B84A8;font-weight:700}
+  .xbtn{
+    position:absolute;top:14px;right:14px;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);
+    background:#fff;color:#7A7495;font-size:15px;cursor:pointer;display:grid;place-items:center;line-height:1
+  }
+  .xbtn:hover{background:#F7F4FE}
+  .sheet-body{padding:14px 16px 6px}
+  .sheet-foot{
+    display:flex;gap:8px;justify-content:flex-end;padding:12px 16px 16px;border-top:1px solid #F1EDFA;
+    background:#FDFCFF;position:sticky;bottom:0
+  }
+
+  .toast{
+    position:fixed;left:50%;bottom:24px;transform:translate(-50%,14px);z-index:90;background:var(--ink);color:#fff;
+    border-radius:999px;padding:10px 16px;font-size:12.5px;font-weight:700;opacity:0;pointer-events:none;
+    transition:opacity .2s ease, transform .2s ease;max-width:calc(100vw - 40px);text-align:center;
+    box-shadow:0 16px 34px -14px rgba(20,16,40,.7)
+  }
+  .toast.on{opacity:1;transform:translate(-50%,0)}
+
+  /* ---------- responsive ---------- */
+  @media (max-width:900px){
+    .stats{grid-template-columns:repeat(2,1fr)}
+  }
+  @media (max-width:620px){
+    .wrap{padding:12px 11px 54px}
+    h1{font-size:17px}
+    .mark{width:40px;height:40px;flex-basis:40px;border-radius:13px;font-size:19px}
+    .pill-live{display:none}
+    .seg{flex:1 1 100%}
+    .search{flex:1 1 150px}
+    .stats{gap:7px}
+    .stat{padding:9px 11px;border-radius:13px}
+    .stat b{font-size:18px}
+    .calwrap{padding:7px 6px 9px;border-radius:16px}
+    .calhead{gap:3px;margin-bottom:3px}
+    .calhead div{font-size:9px;padding:2px 0}
+    .cal{gap:3px}
+    .day{min-height:62px;padding:3px;gap:3px;border-radius:9px}
+    .dnum{font-size:10.5px;gap:2px}
+    .dnum .mo{font-size:8px;padding:0 2px}
+    .dnum .hol{display:none}
+    .dnum .urg{display:none}
+    .tags{flex-direction:row;flex-wrap:wrap;gap:2px;margin-top:auto}
+    .tag{width:6px;height:6px;padding:0;border:0;border-radius:50%;font-size:0}
+    .tag .nm{display:none}
+    .tag.any{background:var(--any)} .tag.fresh{background:var(--fresh)} .tag.exp{background:var(--exp)}
+    .tag.more{display:none}
+    .mcount{
+      display:inline-flex;position:absolute;top:3px;right:3px;font-size:9px;font-weight:800;color:#fff;
+      background:var(--lilac);border-radius:999px;min-width:14px;height:14px;align-items:center;justify-content:center;padding:0 3px
+    }
+    .day.soon .mcount{background:var(--red)}
+    .modal{padding:0;align-items:flex-end}
+    .sheet{max-width:none;border-radius:24px 24px 0 0;max-height:92vh}
+    .sheet-body{padding:12px 12px 4px}
+    .job{padding:11px 12px;border-radius:14px}
+    .job h4{font-size:14px}
+    .meta div{font-size:11px}
+    .nextup{font-size:12px;padding:10px 12px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation-duration:.001s !important;transition-duration:.001s !important}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <div class="brand">
+      <div class="mark" aria-hidden="true">💼</div>
+      <div>
+        <h1>경기권 품질관리 정규직 채용 달력</h1>
+        <div class="sub">2026년 11월 30일(월) 기준 · 정규직만(계약직 제외) · 매일 09:30 자동 점검</div>
+      </div>
+    </div>
+    <div class="pill-live"><span class="dot-live"></span> <span id="stPill">오늘 마감 2건</span></div>
+  </header>
+
+  <div class="nextup" id="nextup"></div>
+
+  <section class="stats" aria-label="요약">
+    <div class="stat"><span>마감 공고</span><b id="stTotal">0</b><em>건</em></div>
+    <div class="stat hot"><span>오늘 마감</span><b id="stToday">0</b><em>건</em></div>
+    <div class="stat"><span>7일 내 마감</span><b id="stWeek">0</b><em>건</em></div>
+    <div class="stat"><span>지원 완료</span><b id="stApplied">0</b><em>건</em></div>
+  </section>
+
+  <section class="controls" aria-label="필터">
+    <div class="crow">
+      <div class="seg" id="seg" role="group" aria-label="경력 필터"></div>
+      <label class="search">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.2-3.2"/></svg>
+        <input id="q" type="search" placeholder="지역·회사 검색 (예: 용인, 화성, QA)" autocomplete="off">
+      </label>
+      <div class="view" id="view" role="group" aria-label="보기 방식">
+        <button type="button" data-view="cal" class="on" aria-pressed="true">달력</button>
+        <button type="button" data-view="list" aria-pressed="false">리스트</button>
+      </div>
+    </div>
+    <div class="resultline" id="resultline"></div>
+    <div class="key">
+      <span class="k-any"><i></i>경력무관</span>
+      <span class="k-fresh"><i></i>신입·경력(신입 포함)</span>
+      <span class="k-exp"><i></i>경력직</span>
+      <span class="k-soon"><i></i>마감 임박(D-3)</span>
+    </div>
+  </section>
+
+  <section id="calview">
+    <div class="calwrap">
+      <div class="calhead" aria-hidden="true"><div>일</div><div>월</div><div>화</div><div>수</div><div>목</div><div>금</div><div>토</div></div>
+      <div class="cal" id="cal"></div>
+    </div>
+  </section>
+
+  <section id="listview" hidden></section>
+
+  <section class="sec" id="alwayssec">
+    <h2>상시 채용 · 채용 시 마감 <b id="alwCount">0</b></h2>
+    <p class="desc">마감일이 따로 없는 공고예요. 상단 경력·지역 필터가 그대로 적용됩니다.</p>
+    <div id="alist"></div>
+  </section>
+
+  <footer>
+    <b>2026-11-30 14:55 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
+    삼일제약 품질관리약사는 <b>약사 면허 필수</b>라 참고용으로만 표시했습니다. · 원문 링크가 없는 5건은 사이트에서 공고명으로 검색해 확인이 필요해요.<br>
+    날짜·마감 시각은 조회 시점 기준이라, 지원 전에 원문에서 한 번 더 확인해 주세요. · 지원 완료 체크는 이 브라우저에만 저장됩니다.
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mtitle">
+  <div class="sheet" id="sheet"></div>
+</div>
+
+<script>
+(function(){
+'use strict';
+
+/* ================= 데이터 ================= */
+var BASE = '2026-11-30';
+
+var JOBS = [
+  {id:'j01',date:'2026-11-30',company:'인텍전기전자㈜',short:'인텍전기',role:'품질관리(제품검사) 팀원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 봉담읍',area:'화성',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50397702',note:'경력무관 — 신입도 지원할 수 있어요.'},
+
+  {id:'j02',date:'2026-11-30',company:'㈜아모텍',short:'아모텍',role:'품질관리 (평택/포승·천안)',
+   exp:'신입·경력(대졸)',type:'fresh',fit:['new','mid'],loc:'평택시 포승읍',area:'평택',time:'채용 시 마감',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50211126',note:'채용 시 마감 공고 — 마감일은 11/30 조회 기준이에요.'},
+
+  {id:'j03',date:'2026-12-01',company:'현대모비스',short:'현대모비스',role:'조향현가 신차품질 (신입·관리직)',
+   exp:'신입 (2027.2 졸업예정·기졸업)',type:'fresh',fit:['new'],loc:'의왕시 의왕연구소',area:'의왕',time:'15:00',src:'기업 공홈',
+   url:'https://careers.mobis.com/jobs-view?seq=4215',note:'마감이 15:00이라 오전 중 서류 제출이 안전해요.'},
+
+  {id:'j04',date:'2026-12-01',company:'영진약품㈜',short:'영진약품',role:'품질시험(QA)',
+   exp:'신입',type:'fresh',fit:['new'],loc:'화성시 남양읍',area:'화성',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50435661'},
+
+  {id:'j05',date:'2026-12-03',company:'㈜PN풍년',short:'PN풍년',role:'품질관리 (사원·대리)',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50394353'},
+
+  {id:'j06',date:'2026-12-03',company:'지엘팜텍㈜',short:'지엘팜텍',role:'안양공장 QA팀',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안양시 만안구',area:'안양',time:'23:59',src:'사람인',
+   url:'',note:'원문 링크 미확보 — 사람인에서 공고명으로 검색해 확인이 필요해요.'},
+
+  {id:'j07',date:'2026-12-05',company:'덕일산업㈜',short:'덕일산업',role:'품질관리팀',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'평택시 세교동',area:'평택',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50310573'},
+
+  {id:'j08',date:'2026-12-05',company:'㈜원익피앤이',short:'원익피앤이',role:'2차전지 설비 품질관리',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'수원시',area:'수원',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55501309'},
+
+  {id:'j09',date:'2026-12-06',company:'SPL(SPC그룹)',short:'SPL',role:'품질경영팀 품질관리',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'평택시',area:'평택',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50427816'},
+
+  {id:'j10',date:'2026-12-06',company:'㈜위닉스',short:'위닉스',role:'품질경영팀',
+   exp:'신입·경력(초대졸↑)',type:'fresh',fit:['new','mid'],loc:'화성시 장안면',area:'화성',time:'24:00',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50432784'},
+
+  {id:'j11',date:'2026-12-10',company:'㈜에이디켐테크',short:'에이디켐',role:'[품질보증부] 품질관리(QC)',
+   exp:'경력무관(신입 포함)',type:'any',fit:['mid','new'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55530942'},
+
+  {id:'j12',date:'2026-12-11',company:'㈜지피피',short:'지피피',role:'품질관리',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'용인시 처인구 백암면',area:'용인',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50350282'},
+
+  {id:'j13',date:'2026-12-12',company:'회명정보통신㈜',short:'회명정보',role:'철도차량 부품 품질관리(품질팀장)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'군포시',area:'군포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553196',note:'품질팀장 직급 공고인데 경력무관으로 게시돼 있어요.'},
+
+  {id:'j14',date:'2026-12-13',company:'㈜바프',short:'바프',role:'광주공장 품질관리팀',
+   exp:'신입·경력 1년↑',type:'fresh',fit:['new','mid'],loc:'경기 광주시',area:'광주',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50427467'},
+
+  {id:'j15',date:'2026-12-16',company:'대진기전㈜',short:'대진기전',role:'품질관리팀 사원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'부천시 원미구',area:'부천',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50368539'},
+
+  {id:'j16',date:'2026-12-17',company:'㈜윈텍오토메이션',short:'윈텍오토',role:'품질관리(제품개발품질)',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'수원시 영통구',area:'수원',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50381607',warn:'정규직+계약직 동시',
+   note:'정규직(수습 3개월)과 계약직(정규직 전환 가능)을 함께 모집해요. 지원할 때 정규직 트랙을 확인하세요.'},
+
+  {id:'j17',date:'2026-12-19',company:'한국디비케이㈜',short:'한국DBK',role:'연구소 품질관리·제품개발·공정관리',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55340061'},
+
+  {id:'j18',date:'2026-12-20',company:'㈜태명실업',short:'태명실업',role:'생산관리팀·품질관리팀',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'경기 (복수 근무지)',area:'경기',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50403989'},
+
+  {id:'j19',date:'2026-12-21',company:'㈜유니켐',short:'유니켐',role:'후가공사업부 품질관리',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'화성시 장안면',area:'화성',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50333035'},
+
+  {id:'j20',date:'2026-12-21',company:'㈜아젠컴',short:'아젠컴',role:'공정 품질 검사',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'잡코리아',
+   url:'',note:'원문 링크 미확보 — 잡코리아에서 공고명으로 검색해 확인이 필요해요.'},
+
+  {id:'j21',date:'2026-12-23',company:'㈜디엠에스',short:'디엠에스',role:'반도체 PCB 품질 관리',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'여주시',area:'여주',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645683'},
+
+  {id:'j22',date:'2026-12-24',company:'㈜스카이칩스',short:'스카이칩스',role:'반도체 IC 품질 및 공정 관리',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기',area:'경기',time:'23:59',src:'이전 확인',
+   url:'',note:'이전 실행에서 확인한 공고예요. 원문 링크 재확인이 필요해요.'},
+
+  {id:'j23',date:'2026-12-26',company:'에어퍼스트',short:'에어퍼스트',role:'품질관리부 QA specialist',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'용인시',area:'용인',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50436184'},
+
+  {id:'j24',date:'2026-12-26',company:'㈜하이게인안테나',short:'하이게인',role:'위성부문 품질관리팀',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'안산시',area:'안산',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50435976'},
+
+  {id:'j25',date:'2026-12-27',company:'㈜다람이엔지',short:'다람이엔지',role:'품질관리담당자',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'화성시 우정읍',area:'화성',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50441110'},
+
+  {id:'j26',date:'2026-12-27',company:'㈜에스티엘',short:'에스티엘',role:'QC(품질관리)팀',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'경기',area:'경기',time:'23:59',src:'사람인',
+   url:'',note:'원문 링크 미확보 — 사람인에서 공고명으로 검색해 확인이 필요해요.'},
+
+  {id:'j27',date:'2026-12-30',company:'금강쿼츠㈜',short:'금강쿼츠',role:'공정 품질관리 담당자',
+   exp:'경력',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55700638',note:'경력 연차 조건은 원문 공고에서 확인해 주세요.'},
+
+  {id:'j28',date:'2026-12-31',company:'현대자동차 로보틱스랩',short:'로보틱스랩',role:'로보틱스 SW/HW 검증·품질 관리',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기',area:'경기',time:'23:59',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/398833',note:'HW 검증 직무는 wanted.co.kr/wd/398838 — 마감일이 같은지 원문에서 확인하세요.'},
+
+  {id:'j29',date:'2026-12-31',company:'텃골팜 용인지점',short:'텃골팜',role:'품질관리',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'용인시 처인구',area:'용인',time:'23:59',src:'이전 확인',
+   url:'',note:'이전 실행에서 확인한 공고예요. 원문 링크 재확인이 필요해요.'},
+
+  {id:'j30',date:'2026-12-31',company:'삼일제약㈜',short:'삼일제약',role:'품질관리약사 (안산)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시',area:'안산',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50436052',warn:'약사 면허 필수',
+   note:'약사 자격이 필수라 일반 지원 대상은 아니에요. 참고용으로만 표시했습니다.'}
+];
+
+var ALWAYS = [
+  {id:'a01',company:'CJ올리브영 (양지)',short:'CJ올리브영',role:'입출고 품질관리 담당자',
+   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'용인시 처인구 양지면',area:'용인',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/388110'},
+  {id:'a02',company:'CJ올리브영 (안성)',short:'CJ올리브영',role:'국내·수출 입출고 품질관리 담당자',
+   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'안성시 대덕면',area:'안성',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/390993'},
+  {id:'a03',company:'유한코스메틱',short:'유한코스메틱',role:'품질관리 · 품질보증 (팀장 포함)',
+   exp:'경력 2~5년 · 팀장 5~7년',type:'exp',fit:['mid','exp5'],loc:'오산시',area:'오산',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/397783'},
+  {id:'a04',company:'이노서스',short:'이노서스',role:'생산 품질관리 담당자 (QC)',
+   exp:'경력 1~10년',type:'exp',fit:['mid'],loc:'안양시 동안구',area:'안양',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/384424'},
+  {id:'a05',company:'레신저스',short:'레신저스',role:'품질경영(QM)',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'성남시 분당구 (판교)',area:'성남',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/391669'},
+  {id:'a06',company:'이미인',short:'이미인',role:'품질관리',
+   exp:'경력 1~12년',type:'exp',fit:['mid'],loc:'경기',area:'경기',src:'원티드',
+   url:'https://www.wanted.co.kr/wd/394771'},
+  {id:'a07',company:'동진쎄미켐',short:'동진쎄미켐',role:'생산직 POOL — 품질관리 및 분석',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50312394'},
+  {id:'a08',company:'동원시스템즈',short:'동원시스템즈',role:'이천 알루미늄캔·엔드 품질관리',
+   exp:'경력',type:'exp',fit:['mid'],loc:'이천시',area:'이천',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50311192'},
+  {id:'a09',company:'쌍용전기㈜',short:'쌍용전기',role:'GIS 품질관리',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'김포시',area:'김포',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55619030'},
+  {id:'a10',company:'㈜명인화장품',short:'명인화장품',role:'품질관리',
+   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'김포시',area:'김포',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55685926'},
+  {id:'a11',company:'㈜티제이에스',short:'티제이에스',role:'품질관리팀',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시 만세구',area:'화성',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55584333'},
+  {id:'a12',company:'㈜에스이아이',short:'에스이아이',role:'품질관리',
+   exp:'신입',type:'fresh',fit:['new'],loc:'안성시',area:'안성',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55213639'},
+  {id:'a13',company:'㈜한백정밀',short:'한백정밀',role:'품질관리자 (과장급)',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'안산시 단원구',area:'안산',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55374356'}
+];
+
+var TYPE_LABEL = {any:'경력무관', fresh:'신입·경력', exp:'경력직'};
+var CAREERS = [{k:'all',l:'전체'},{k:'mid',l:'만3년·경력무관'},{k:'exp5',l:'경력 5년+'},{k:'new',l:'신입'}];
+var HOLS = {'2026-12-25':'크리스마스'};
+
+/* ================= 유틸 ================= */
+function $(s, r){ return (r||document).querySelector(s); }
+function $$(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); }
+function esc(s){
+  return String(s === null || s === undefined ? '' : s)
+    .replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function nz(v){ return v === null || v === undefined || v === '' ? '—' : v; }
+
+var DAYS = ['일','월','화','수','목','금','토'];
+function parts(iso){ var a = iso.split('-'); return [parseInt(a[0],10), parseInt(a[1],10), parseInt(a[2],10)]; }
+function dt(iso){ var p = parts(iso); return new Date(p[0], p[1]-1, p[2]); }
+function isoOf(d){
+  var m = d.getMonth()+1, c = d.getDate();
+  return d.getFullYear() + '-' + (m<10?'0':'') + m + '-' + (c<10?'0':'') + c;
+}
+var REAL_TODAY = isoOf(new Date());
+var TODAY = (REAL_TODAY >= '2026-11-29' && REAL_TODAY <= '2026-12-31') ? REAL_TODAY : BASE;
+function fmtFull(isoStr){ var p = parts(isoStr); return p[1] + '월 ' + p[2] + '일 (' + DAYS[dt(isoStr).getDay()] + ')'; }
+function diffDays(a, b){ return Math.round((dt(b) - dt(a)) / 86400000); }
+function dday(isoStr){ return diffDays(TODAY, isoStr); }
+function ddayLabel(isoStr){
+  var n = dday(isoStr);
+  return n === 0 ? 'D-DAY' : (n > 0 ? 'D-' + n : '마감 지남');
+}
+function isSoon(isoStr){ var n = dday(isoStr); return n >= 0 && n <= 3; }
+function deadlineText(j){
+  return fmtFull(j.date) + (j.time ? ' · ' + j.time : '');
+}
+
+/* ================= 저장 ================= */
+var store = (function(){
+  var ok = true, mem = {};
+  try { window.localStorage.setItem('__qc','1'); window.localStorage.removeItem('__qc'); }
+  catch(e){ ok = false; }
+  return {
+    get:function(k){ try{ return ok ? window.localStorage.getItem(k) : (mem[k]||null); }catch(e){ return mem[k]||null; } },
+    set:function(k,v){ try{ if(ok){ window.localStorage.setItem(k,v); } else { mem[k]=v; } }catch(e){ mem[k]=v; } }
+  };
+})();
+var PREF = 'danniQc:';
+function isApplied(id){ return store.get(PREF + 'apply:' + id) === '1'; }
+function setApplied(id, on){ store.set(PREF + 'apply:' + id, on ? '1' : '0'); }
+
+/* ================= 상태 / 필터 ================= */
+var state = { career:'all', q:'', view:'cal' };
+
+function passCareer(j){
+  if (state.career === 'all') return true;
+  return (j.fit || []).indexOf(state.career) !== -1;
+}
+function passQ(j){
+  if (!state.q) return true;
+  var hay = [j.company, j.short, j.role, j.exp, j.loc, j.area, j.src, j.note||'', j.warn||'', TYPE_LABEL[j.type]||'']
+    .join(' ').toLowerCase();
+  return hay.indexOf(state.q.toLowerCase()) !== -1;
+}
+function pass(j){ return passCareer(j) && passQ(j); }
+
+function deadlineJobs(){
+  return JOBS.filter(pass).sort(function(a,b){
+    if (a.date !== b.date) return a.date < b.date ? -1 : 1;
+    return JOBS.indexOf(a) - JOBS.indexOf(b);
+  });
+}
+function alwaysJobs(){ return ALWAYS.filter(pass); }
+function appliedCount(){
+  return JOBS.concat(ALWAYS).filter(function(j){ return isApplied(j.id); }).length;
+}
+
+/* ================= 렌더: 통계 / 상단 ================= */
+function renderStats(){
+  var jobs = deadlineJobs();
+  var todayN = jobs.filter(function(j){ return j.date === TODAY; }).length;
+  var weekN = jobs.filter(function(j){ var n = dday(j.date); return n >= 0 && n <= 6; }).length;
+  $('#stTotal').textContent = jobs.length;
+  $('#stToday').textContent = todayN;
+  $('#stWeek').textContent = weekN;
+  $('#stApplied').textContent = appliedCount();
+  $('#stPill').textContent = '오늘 마감 ' + todayN + '건';
+  renderNext();
+}
+
+function renderNext(){
+  var jobs = deadlineJobs().filter(function(j){ return dday(j.date) >= 0; });
+  var el = $('#nextup');
+  if (!jobs.length){
+    el.innerHTML = '<span class="npico">✅</span><span class="np">표시 중인 마감 공고가 없어요. 필터를 넓혀보세요.</span>';
+    return;
+  }
+  var first = jobs[0].date;
+  var same = jobs.filter(function(j){ return j.date === first; });
+  el.innerHTML =
+    '<span class="npico">⏰</span>' +
+    '<span>가장 가까운 마감 <b>' + esc(fmtFull(first)) + (first === TODAY ? ' · 오늘' : '') + '</b> — ' +
+    same.map(function(j){ return esc(j.company); }).join(', ') + ' <span style="color:#8B84A8">(' + same.length + '건)</span></span>' +
+    '<button type="button" class="npbtn" data-open="' + first + '">상세 보기</button>';
+}
+
+/* ================= 렌더: 필터 UI ================= */
+function renderSeg(){
+  var html = '';
+  for (var i=0;i<CAREERS.length;i++){
+    var c = CAREERS[i];
+    var n = JOBS.filter(function(j){
+      return passQ(j) && (c.k === 'all' || (j.fit||[]).indexOf(c.k) !== -1);
+    }).length;
+    html += '<button type="button" data-career="' + c.k + '"' + (state.career === c.k ? ' class="on" aria-pressed="true"' : ' aria-pressed="false"') + '>' +
+      esc(c.l) + '<b>' + n + '</b></button>';
+  }
+  $('#seg').innerHTML = html;
+}
+
+function renderResult(){
+  var jobs = deadlineJobs();
+  $('#resultline').innerHTML = '표시 <b>' + jobs.length + '</b>건 · 마감 공고 전체 <b>' + JOBS.length + '</b>건 · 상시 <b>' + alwaysJobs().length + '</b>건' +
+    (appliedCount() ? ' · 지원 완료 <b>' + appliedCount() + '</b>건' : '');
+}
+
+/* ================= 렌더: 달력 ================= */
+var CAL_START = '2026-11-29', CAL_END = '2026-12-31';
+function calCells(){
+  var out = [], cur = dt(CAL_START), end = dt(CAL_END);
+  while (cur <= end){ out.push(isoOf(cur)); cur = new Date(cur.getTime() + 86400000); }
+  var lead = dt(CAL_START).getDay();
+  for (var i=0;i<lead;i++) out.unshift(null);
+  while (out.length % 7 !== 0) out.push(null);
+  return out;
+}
+
+function renderCal(){
+  var jobs = deadlineJobs(), byDate = {};
+  jobs.forEach(function(j){ (byDate[j.date] = byDate[j.date] || []).push(j); });
+
+  var arr = calCells(), html = '';
+  for (var i=0;i<arr.length;i+=7){
+    for (var k=0;k<7;k++){
+      var d = arr[i+k];
+      if (!d){ html += '<div class="day empty" aria-hidden="true"></div>'; continue; }
+      var list = byDate[d] || [];
+      var p = parts(d), hol = HOLS[d];
+      var cls = 'day';
+      if (d === TODAY) cls += ' today';
+      if (d < TODAY) cls += ' past';
+      if (list.length && isSoon(d)) cls += ' soon';
+
+      var moTag = (p[2] === 29) ? '<span class="mo">11월</span>' : (p[2] === 1 ? '<span class="mo">12월</span>' : '');
+      var urg = (list.length && isSoon(d)) ? '<span class="urg">임박</span>' : '';
+      var tags = '';
+      if (list.length){
+        var shown = Math.min(list.length, 3);
+        for (var n=0;n<shown;n++){
+          var j = list[n];
+          tags += '<span class="tag ' + j.type + (isApplied(j.id) ? ' done' : '') + '"><span class="nm">' + esc(j.short) + '</span></span>';
+        }
+        if (list.length > 3) tags += '<span class="tag more"><span class="nm">+' + (list.length-3) + '</span></span>';
+      }
+      var label = p[1] + '월 ' + p[2] + '일 ' + DAYS[dt(d).getDay()] + '요일' + (list.length ? ', 마감 ' + list.length + '건' : ', 마감 없음');
+      if (hol) label += ', ' + hol;
+      html += '<button type="button" class="' + cls + '" data-date="' + d + '" aria-label="' + esc(label) + '">' +
+        '<span class="dnum">' + p[2] + moTag + (hol ? '<span class="mo hol">' + esc(hol) + '</span>' : '') + urg + '</span>' +
+        '<span class="tags">' + tags + '</span>' +
+        (list.length ? '<span class="mcount">' + list.length + '</span>' : '') +
+      '</button>';
+    }
+  }
+  $('#cal').innerHTML = html;
+}
+
+/* ================= 렌더: 리스트 ================= */
+function renderList(){
+  var jobs = deadlineJobs(), html = '';
+  if (!jobs.length){
+    html = '<div class="empty">조건에 맞는 마감 공고가 없어요.<br>경력 필터나 검색어를 넓혀보세요.</div>';
+  } else {
+    var groups = {}, order = [];
+    jobs.forEach(function(j){
+      if (!groups[j.date]){ groups[j.date] = []; order.push(j.date); }
+      groups[j.date].push(j);
+    });
+    order.sort();
+    order.forEach(function(d){
+      var list = groups[d];
+      var badge = (d === TODAY ? ' · 오늘' : (isSoon(d) ? ' · 마감 임박' : ''));
+      html += '<div class="group"><div class="ghead"><h3>' + esc(fmtFull(d)) + '</h3>' +
+        '<span>' + list.length + '건' + badge + ' · ' + esc(ddayLabel(d)) + '</span></div>' +
+        list.map(function(j){ return jobCard(j); }).join('') + '</div>';
+    });
+  }
+  $('#listview').innerHTML = html;
+}
+
+/* ================= 렌더: 상시 ================= */
+function renderAlways(){
+  var list = alwaysJobs();
+  $('#alwCount').textContent = list.length;
+  $('#alist').innerHTML = list.length
+    ? list.map(function(j){ return jobCard(j, true); }).join('')
+    : '<div class="empty">조건에 맞는 상시 채용 공고가 없어요.</div>';
+}
+
+/* ================= 카드 ================= */
+function jobCard(j, always){
+  var app = isApplied(j.id);
+  var dd = always ? '' : ddayLabel(j.date);
+  var ddCls = 'pill dday' + ((!always && dday(j.date) <= 3) ? ' hot' : '');
+  var meta = always
+    ? '<div><dt>근무지</dt><dd>' + esc(j.loc) + '</dd></div>' +
+      '<div><dt>경력</dt><dd>' + esc(j.exp) + '</dd></div>' +
+      '<div><dt>마감</dt><dd>상시 채용</dd></div>'
+    : '<div><dt>근무지</dt><dd>' + esc(j.loc) + '</dd></div>' +
+      '<div><dt>경력</dt><dd>' + esc(j.exp) + '</dd></div>' +
+      '<div><dt>마감</dt><dd>' + esc(deadlineText(j)) + '</dd></div>';
+
+  return '<article class="job t-' + j.type + (app ? ' applied' : '') + '" data-id="' + j.id + '">' +
+    '<div class="jh">' +
+      '<span class="pill ' + j.type + '">' + esc(TYPE_LABEL[j.type] || '') + '</span>' +
+      (j.warn ? '<span class="pill warn">' + esc(j.warn) + '</span>' : '') +
+      (dd ? '<span class="' + ddCls + '">' + dd + '</span>' : '') +
+      '<span class="src">' + esc(j.src) + '</span>' +
+    '</div>' +
+    '<h4>' + esc(j.company) + '<span class="applied-tag">✓ 지원 완료</span></h4>' +
+    '<p class="role">' + esc(j.role) + '</p>' +
+    '<dl class="meta">' + meta + '</dl>' +
+    (j.note ? '<p class="note">' + esc(j.note) + '</p>' : '') +
+    '<div class="ja">' +
+      (j.url
+        ? '<a class="btn primary" href="' + esc(j.url) + '" target="_blank" rel="noopener noreferrer">원문 공고 열기 ↗</a>'
+        : '<span class="btn ghost" aria-disabled="true">원문 링크 확인 중</span>') +
+      '<button type="button" class="btn' + (app ? ' on' : '') + '" data-apply="' + j.id + '">' +
+        (app ? '✓ 지원 완료' : '지원 완료 체크') + '</button>' +
+    '</div>' +
+  '</article>';
+}
+
+/* ================= 모달 ================= */
+var modal = $('#modal'), sheet = $('#sheet');
+
+function openDay(d){
+  var list = deadlineJobs().filter(function(j){ return j.date === d; });
+  if (!list.length){
+    showToast(fmtFull(d) + '에 마감하는 공고가 없어요');
+    return;
+  }
+  sheet.innerHTML =
+    '<div class="sheet-top">' +
+      '<div class="slabel">마감일</div>' +
+      '<h3 id="mtitle">' + esc(fmtFull(d)) + '</h3>' +
+      '<p class="ssub">' + list.length + '건 마감 · ' + esc(ddayLabel(d)) +
+        (isSoon(d) ? ' · 마감 임박' : '') + (d === TODAY ? ' · 오늘' : '') + '</p>' +
+      '<button type="button" class="xbtn" data-close aria-label="닫기">✕</button>' +
+    '</div>' +
+    '<div class="sheet-body">' + list.map(function(j){ return jobCard(j); }).join('') + '</div>' +
+    '<div class="sheet-foot"><button type="button" class="btn primary" data-close>닫기</button></div>';
+  modal.classList.add('open');
+  document.body.style.overflow = 'hidden';
+  var x = sheet.querySelector('[data-close]');
+  if (x && x.focus) x.focus();
+}
+
+function closeModal(){
+  modal.classList.remove('open');
+  document.body.style.overflow = '';
+}
+
+var toastEl = $('#toast'), toastTimer = null;
+function showToast(msg){
+  toastEl.textContent = msg;
+  toastEl.classList.add('on');
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(function(){ toastEl.classList.remove('on'); }, 1900);
+}
+
+/* ================= 지원 완료 토글 ================= */
+function toggleApply(id){
+  var on = !isApplied(id);
+  setApplied(id, on);
+  $$('[data-apply="' + id + '"]').forEach(function(b){
+    b.classList.toggle('on', on);
+    b.textContent = on ? '✓ 지원 완료' : '지원 완료 체크';
+  });
+  $$('.job[data-id="' + id + '"]').forEach(function(c){ c.classList.toggle('applied', on); });
+  renderStats(); renderCal(); renderList(); renderAlways(); renderResult();
+  showToast(on ? '지원 완료로 표시했어요' : '지원 완료 표시를 해제했어요');
+}
+
+/* ================= 전체 렌더 ================= */
+function renderAll(){
+  renderSeg(); renderResult(); renderStats(); renderCal(); renderList(); renderAlways();
+}
+
+/* ================= 이벤트 ================= */
+document.addEventListener('click', function(e){
+  var t = e.target;
+  if (!t || !t.closest) return;
+
+  var ap = t.closest('[data-apply]');
+  if (ap){ toggleApply(ap.getAttribute('data-apply')); return; }
+
+  var op = t.closest('[data-open]');
+  if (op){ openDay(op.getAttribute('data-open')); return; }
+
+  var day = t.closest('.day[data-date]');
+  if (day){ openDay(day.getAttribute('data-date')); return; }
+
+  var cl = t.closest('[data-close]');
+  if (cl && modal.classList.contains('open')){ closeModal(); return; }
+
+  if (t === modal){ closeModal(); return; }
+
+  var seg = t.closest('[data-career]');
+  if (seg){
+    state.career = seg.getAttribute('data-career');
+    renderAll();
+    return;
+  }
+
+  var vw = t.closest('[data-view]');
+  if (vw){
+    state.view = vw.getAttribute('data-view');
+    syncView();
+    return;
+  }
+});
+
+function syncView(){
+  var isCal = state.view === 'cal';
+  $('#calview').hidden = !isCal;
+  $('#listview').hidden = isCal;
+  $$('#view [data-view]').forEach(function(b){
+    var on = b.getAttribute('data-view') === state.view;
+    b.classList.toggle('on', on);
+    b.setAttribute('aria-pressed', on ? 'true' : 'false');
+  });
+}
+
+var searchTimer = null;
+$('#q').addEventListener('input', function(e){
+  var v = e.target.value;
+  clearTimeout(searchTimer);
+  searchTimer = setTimeout(function(){
+    state.q = v.trim();
+    renderAll();
+  }, 130);
+});
+
+document.addEventListener('keydown', function(e){
+  if (e.key === 'Escape' && modal.classList.contains('open')) closeModal();
+});
+
+/* ================= 시작 ================= */
+renderAll();
+syncView();
+})();
+</script>
+</body>
+</html>
