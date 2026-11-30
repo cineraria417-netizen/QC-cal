@@ -8,7 +8,7 @@
 
 ## 보기
 
-GitHub Pages: https://cineraria417-netizen.github.io/qc-calendar/
+GitHub Pages: https://cineraria417-netizen.github.io/QC-cal/
 
 ## 갱신
 
