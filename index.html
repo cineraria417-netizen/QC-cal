@@ -288,7 +288,7 @@
       <div class="mark" aria-hidden="true">💼</div>
       <div>
         <h1>경기권 품질관리 정규직 채용 달력</h1>
-        <div class="sub">2026년 11월 30일(월) 기준 · 정규직만(계약직 제외) · 매일 09:30 자동 점검</div>
+        <div class="sub">2026년 12월 1일(화) 기준 · 정규직만(계약직 제외) · 매일 09:30 자동 점검</div>
       </div>
     </div>
     <div class="pill-live"><span class="dot-live"></span> <span id="stPill">오늘 마감 2건</span></div>
@@ -340,8 +340,8 @@
   </section>
 
   <footer>
-    <b>2026-11-30 14:55 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
-    삼일제약 품질관리약사는 <b>약사 면허 필수</b>라 참고용으로만 표시했습니다. · 원문 링크가 없는 5건은 사이트에서 공고명으로 검색해 확인이 필요해요.<br>
+    <b>2026-12-01 09:45 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
+    삼일제약 품질관리약사는 <b>약사 면허 필수</b>라 참고용으로만 표시했습니다. · 이번에 새로 확인한 공고 17건(광동제약·신풍제약·두산에너빌리티 포함)을 추가했고, 원문 링크는 전부 확보했어요.<br>
     날짜·마감 시각은 조회 시점 기준이라, 지원 전에 원문에서 한 번 더 확인해 주세요. · 지원 완료 체크는 이 브라우저에만 저장됩니다.
   </footer>
 </div>
@@ -357,17 +357,9 @@
 'use strict';
 
 /* ================= 데이터 ================= */
-var BASE = '2026-11-30';
+var BASE = '2026-12-01';
 
 var JOBS = [
-  {id:'j01',date:'2026-11-30',company:'인텍전기전자㈜',short:'인텍전기',role:'품질관리(제품검사) 팀원',
-   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 봉담읍',area:'화성',time:'23:59',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50397702',note:'경력무관 — 신입도 지원할 수 있어요.'},
-
-  {id:'j02',date:'2026-11-30',company:'㈜아모텍',short:'아모텍',role:'품질관리 (평택/포승·천안)',
-   exp:'신입·경력(대졸)',type:'fresh',fit:['new','mid'],loc:'평택시 포승읍',area:'평택',time:'채용 시 마감',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50211126',note:'채용 시 마감 공고 — 마감일은 11/30 조회 기준이에요.'},
-
   {id:'j03',date:'2026-12-01',company:'현대모비스',short:'현대모비스',role:'조향현가 신차품질 (신입·관리직)',
    exp:'신입 (2027.2 졸업예정·기졸업)',type:'fresh',fit:['new'],loc:'의왕시 의왕연구소',area:'의왕',time:'15:00',src:'기업 공홈',
    url:'https://careers.mobis.com/jobs-view?seq=4215',note:'마감이 15:00이라 오전 중 서류 제출이 안전해요.'},
@@ -382,7 +374,7 @@ var JOBS = [
 
   {id:'j06',date:'2026-12-03',company:'지엘팜텍㈜',short:'지엘팜텍',role:'안양공장 QA팀',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안양시 만안구',area:'안양',time:'23:59',src:'사람인',
-   url:'',note:'원문 링크 미확보 — 사람인에서 공고명으로 검색해 확인이 필요해요.'},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55472518'},
 
   {id:'j07',date:'2026-12-05',company:'덕일산업㈜',short:'덕일산업',role:'품질관리팀',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'평택시 세교동',area:'평택',time:'23:59',src:'잡코리아',
@@ -438,16 +430,16 @@ var JOBS = [
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50333035'},
 
   {id:'j20',date:'2026-12-21',company:'㈜아젠컴',short:'아젠컴',role:'공정 품질 검사',
-   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'잡코리아',
-   url:'',note:'원문 링크 미확보 — 잡코리아에서 공고명으로 검색해 확인이 필요해요.'},
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시 정왕동',area:'시흥',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50409127',note:'정규직(수습 3개월) — 공정 Gate 검사, 고졸↑.'},
 
   {id:'j21',date:'2026-12-23',company:'㈜디엠에스',short:'디엠에스',role:'반도체 PCB 품질 관리',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'여주시',area:'여주',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55645683'},
 
   {id:'j22',date:'2026-12-24',company:'㈜스카이칩스',short:'스카이칩스',role:'반도체 IC 품질 및 공정 관리',
-   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기',area:'경기',time:'23:59',src:'이전 확인',
-   url:'',note:'이전 실행에서 확인한 공고예요. 원문 링크 재확인이 필요해요.'},
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기(수원)·경기 외 1',area:'경기',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50425581'},
 
   {id:'j23',date:'2026-12-26',company:'에어퍼스트',short:'에어퍼스트',role:'품질관리부 QA specialist',
    exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'용인시',area:'용인',time:'23:59',src:'잡코리아',
@@ -462,8 +454,8 @@ var JOBS = [
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50441110'},
 
   {id:'j26',date:'2026-12-27',company:'㈜에스티엘',short:'에스티엘',role:'QC(품질관리)팀',
-   exp:'경력무관',type:'any',fit:['mid','new'],loc:'경기',area:'경기',time:'23:59',src:'사람인',
-   url:'',note:'원문 링크 미확보 — 사람인에서 공고명으로 검색해 확인이 필요해요.'},
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'남양주시',area:'남양주',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55689927'},
 
   {id:'j27',date:'2026-12-30',company:'금강쿼츠㈜',short:'금강쿼츠',role:'공정 품질관리 담당자',
    exp:'경력',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
@@ -473,14 +465,89 @@ var JOBS = [
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기',area:'경기',time:'23:59',src:'원티드',
    url:'https://www.wanted.co.kr/wd/398833',note:'HW 검증 직무는 wanted.co.kr/wd/398838 — 마감일이 같은지 원문에서 확인하세요.'},
 
-  {id:'j29',date:'2026-12-31',company:'텃골팜 용인지점',short:'텃골팜',role:'품질관리',
-   exp:'경력무관',type:'any',fit:['mid','new'],loc:'용인시 처인구',area:'용인',time:'23:59',src:'이전 확인',
-   url:'',note:'이전 실행에서 확인한 공고예요. 원문 링크 재확인이 필요해요.'},
+  {id:'j29',date:'2026-12-31',company:'텃골팜 용인지점',short:'텃골팜',role:'품질관리 직원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'용인시 처인구 양지읍',area:'용인',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55611334'},
 
   {id:'j30',date:'2026-12-31',company:'삼일제약㈜',short:'삼일제약',role:'품질관리약사 (안산)',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시',area:'안산',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50436052',warn:'약사 면허 필수',
-   note:'약사 자격이 필수라 일반 지원 대상은 아니에요. 참고용으로만 표시했습니다.'}
+   note:'약사 자격이 필수라 일반 지원 대상은 아니에요. 참고용으로만 표시했습니다.'},
+
+  {id:'j31',date:'2026-12-06',company:'광동제약㈜',short:'광동제약',role:'생산본부 품질부문 QC (품질관리2팀)',
+   exp:'신입·경력(5년 이하)',type:'fresh',fit:['new','mid'],loc:'평택시 산단로 114 GMP공장',area:'평택',time:'23:59',src:'잡코리아·기업 공홈',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50445363',
+   note:'정규직·4년제 대졸(화학·화공·생명공학 등). QC 완제품 시험·안정성 시험·분석장비 관리. HPLC·GC 경험 우대.'},
+
+  {id:'j32',date:'2026-12-13',company:'신풍제약㈜',short:'신풍제약',role:'품질본부 품질보증(QA)',
+   exp:'신입·경력 1년↑',type:'fresh',fit:['new','mid'],loc:'안산시 단원구 원시로 7',area:'안산',time:'23:59',src:'잡코리아·기업 공홈',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50425409',warn:'수습 6개월',
+   note:'정규직(수습 6개월) — 품질보증QA. 주5일 08:30~17:30, 대졸↑.'},
+
+  {id:'j33',date:'2026-12-31',company:'두산에너빌리티㈜',short:'두산에너빌',role:'원자력 I&C 품질관리 (경력)',
+   exp:'경력 5~10년',type:'exp',fit:['exp5'],loc:'화성시 동탄구',area:'화성',time:'채용 시 마감',src:'잡코리아·기업 공홈',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50438120',
+   note:'접수 2026.07.13~12.31(채용 시 마감). 원자력·플랜트 품질검사 경력 5~10년 요구.'},
+
+  {id:'j34',date:'2026-12-31',company:'㈜덕성하이텍',short:'덕성하이텍',role:'품질경영실 신입 및 경력',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714458'},
+
+  {id:'j35',date:'2026-12-31',company:'아이막',short:'아이막',role:'품질검사원(QC)',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714376'},
+
+  {id:'j36',date:'2026-12-31',company:'㈜신양산업',short:'신양산업',role:'품질관리(QC)',
+   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55714336'},
+
+  {id:'j37',date:'2026-12-31',company:'㈜파워맥스',short:'파워맥스',role:'변압기 시험·검사 (신입/경력)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713997'},
+
+  {id:'j38',date:'2026-12-31',company:'㈜유피티',short:'유피티',role:'반도체 부품 출하 QC',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713718'},
+
+  {id:'j39',date:'2026-12-31',company:'㈜메인텍',short:'메인텍',role:'품질팀 검사성적서·문서보조',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713700'},
+
+  {id:'j40',date:'2026-12-31',company:'유진전기공업㈜',short:'유진전기',role:'품질관리 신입 및 경력',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713653'},
+
+  {id:'j41',date:'2026-12-31',company:'㈜아텍',short:'아텍',role:'판금배관 품질검사자',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713621'},
+
+  {id:'j42',date:'2026-12-31',company:'㈜호산',short:'호산',role:'품질개발팀 (자동차부품)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713613'},
+
+  {id:'j43',date:'2026-12-31',company:'동일제강㈜',short:'동일제강',role:'알루미늄 자동차부품 품질팀',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713607'},
+
+  {id:'j44',date:'2026-12-31',company:'㈜대신',short:'대신',role:'자동차용 볼트 SQ 품질관리',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713544'},
+
+  {id:'j45',date:'2026-12-30',company:'㈜엔씨테크17',short:'엔씨테크17',role:'품질검사 담당자',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710313'},
+
+  {id:'j46',date:'2026-12-30',company:'㈜제이웨이브',short:'제이웨이브',role:'의료기기·의약외품 품질관리',
+   exp:'신입',type:'fresh',fit:['new'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710076'},
+
+  {id:'j47',date:'2026-12-30',company:'㈜비아이티아이',short:'비아이티아이',role:'품질관리·작동테스트·물류관리',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'광명시',area:'광명',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55710496'},
+
+  {id:'j48',date:'2027-01-30',company:'대기공업㈜',short:'대기공업',role:'품질관리 사무원 (신입/경력)',
+   exp:'경력',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713773'}
 ];
 
 var ALWAYS = [
@@ -522,12 +589,15 @@ var ALWAYS = [
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55213639'},
   {id:'a13',company:'㈜한백정밀',short:'한백정밀',role:'품질관리자 (과장급)',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'안산시 단원구',area:'안산',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55374356'}
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55374356'},
+  {id:'a14',company:'㈜케이엠',short:'케이엠',role:'품질관리팀',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안성시',area:'안성',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55713855'}
 ];
 
 var TYPE_LABEL = {any:'경력무관', fresh:'신입·경력', exp:'경력직'};
 var CAREERS = [{k:'all',l:'전체'},{k:'mid',l:'만3년·경력무관'},{k:'exp5',l:'경력 5년+'},{k:'new',l:'신입'}];
-var HOLS = {'2026-12-25':'크리스마스'};
+var HOLS = {'2026-12-25':'크리스마스','2027-01-01':'신정'};
 
 /* ================= 유틸 ================= */
 function $(s, r){ return (r||document).querySelector(s); }
@@ -546,7 +616,7 @@ function isoOf(d){
   return d.getFullYear() + '-' + (m<10?'0':'') + m + '-' + (c<10?'0':'') + c;
 }
 var REAL_TODAY = isoOf(new Date());
-var TODAY = (REAL_TODAY >= '2026-11-29' && REAL_TODAY <= '2026-12-31') ? REAL_TODAY : BASE;
+var TODAY = (REAL_TODAY >= '2026-11-29' && REAL_TODAY <= '2027-01-31') ? REAL_TODAY : BASE;
 function fmtFull(isoStr){ var p = parts(isoStr); return p[1] + '월 ' + p[2] + '일 (' + DAYS[dt(isoStr).getDay()] + ')'; }
 function diffDays(a, b){ return Math.round((dt(b) - dt(a)) / 86400000); }
 function dday(isoStr){ return diffDays(TODAY, isoStr); }
@@ -649,7 +719,7 @@ function renderResult(){
 }
 
 /* ================= 렌더: 달력 ================= */
-var CAL_START = '2026-11-29', CAL_END = '2026-12-31';
+var CAL_START = '2026-11-29', CAL_END = '2027-01-31';
 function calCells(){
   var out = [], cur = dt(CAL_START), end = dt(CAL_END);
   while (cur <= end){ out.push(isoOf(cur)); cur = new Date(cur.getTime() + 86400000); }
@@ -675,7 +745,7 @@ function renderCal(){
       if (d < TODAY) cls += ' past';
       if (list.length && isSoon(d)) cls += ' soon';
 
-      var moTag = (p[2] === 29) ? '<span class="mo">11월</span>' : (p[2] === 1 ? '<span class="mo">12월</span>' : '');
+      var moTag = (p[2] === 1) ? '<span class="mo">' + p[1] + '월</span>' : ((p[2] === 29 && p[1] === 11) ? '<span class="mo">11월</span>' : '');
       var urg = (list.length && isSoon(d)) ? '<span class="urg">임박</span>' : '';
       var tags = '';
       if (list.length){
