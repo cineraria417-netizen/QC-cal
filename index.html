@@ -340,8 +340,8 @@
   </section>
 
   <footer>
-    <b>2026-12-05 09:40 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
-    이번 회차에 <b>신규 45건</b>(마감 35건 · 상시·채용시 10건)을 추가했어요 — 사람인 43건, 잡코리아 2건. 원티드는 조건에 맞는 신규 공고가 없었어요. 마감·종료된 2건(㈜하이스트컨설팅그룹 시스템검증, 우리엔 QA Engineer)은 정리했고, (주)알머스는 마감일이 01/07로 연장돼 반영했습니다.<br>
+    <b>2026-12-06 09:40 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
+    이번 회차에 <b>신규 10건</b>을 추가했어요 — 사람인 7건, 잡코리아 3건. 원티드는 조건에 맞는 신규 공고가 없었어요. 마감된 2건(덕일산업㈜, ㈜원익피앤이)은 정리했고, 한스컨설팅 반도체모듈 신뢰성평가가 12/20 마감으로 다시 올라와 반영했습니다.<br>
     삼일제약 품질관리약사는 <b>약사 면허 필수</b>라 참고용으로만 표시했습니다. · 날짜·마감 시각은 조회 시점 기준이라, 지원 전에 원문에서 한 번 더 확인해 주세요. · 지원 완료 체크는 이 브라우저에만 저장됩니다.
 </footer>
 </div>
@@ -357,17 +357,9 @@
 'use strict';
 
 /* ================= 데이터 ================= */
-var BASE = '2026-12-05';
+var BASE = '2026-12-06';
 
 var JOBS = [
-  {id:'j07',date:'2026-12-05',company:'덕일산업㈜',short:'덕일산업',role:'품질관리팀',
-   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'평택시 세교동',area:'평택',time:'23:59',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50310573'},
-
-  {id:'j08',date:'2026-12-05',company:'㈜원익피앤이',short:'원익피앤이',role:'2차전지 설비 품질관리',
-   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'수원시',area:'수원',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55501309'},
-
   {id:'j09',date:'2026-12-06',company:'SPL(SPC그룹)',short:'SPL',role:'품질경영팀 품질관리',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'평택시',area:'평택',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50427816'},
@@ -754,9 +746,9 @@ var JOBS = [
    exp:'경력 10~15년',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55731802'},
 
-  {id:'j104',date:'2026-12-17',company:'한스컨설팅',short:'한스컨설팅',role:'반도체모듈 제조사 신뢰성평가',
+  {id:'j104',date:'2026-12-20',company:'한스컨설팅',short:'한스컨설팅',role:'반도체모듈 제조사 신뢰성평가',
    exp:'경력 2~6년',type:'exp',fit:['mid','exp5'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55736296',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763751',
    note:'헤드헌팅 공고(코스닥 상장 반도체모듈사).'},
 
   {id:'j105',date:'2026-12-17',company:'라인서치',short:'라인서치',role:'반도체 팹리스 품질보증(QA) 엔지니어',
@@ -1300,7 +1292,57 @@ var JOBS = [
 
   {id:'j243',date:'2027-01-31',company:'㈜아이엔티에스',short:'아이엔티에스',role:'품질 검사원(용접·가공)',
    exp:'신입·경력 1년↑',type:'fresh',fit:['new','mid'],loc:'평택시 모곡동',area:'평택',time:'23:59',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50489740'}
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50489740'},
+
+  {id:'j244',date:'2026-12-20',company:'(주)미코파워',short:'미코파워',role:'시스템 품질담당',
+   exp:'경력 3~15년',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55751927',
+   note:'수소연료전지 전문기업의 시스템 품질담당이에요.'},
+
+  {id:'j245',date:'2026-12-18',company:'에이치알포유(주)',short:'에이치알포유',role:'내화 채움 품질관리 담당자',
+   exp:'경력 7년↑',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55741644',
+   note:'내화·방화 전문기업 김포 사업장이에요. 헤드헌팅 공고예요.'},
+
+  {id:'j246',date:'2026-12-13',company:'(주)에이프로젠바이오로직스',short:'에이프로젠',role:'제약 품질보증(QA) 신입',
+   exp:'신입',type:'fresh',fit:['new'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인·잡코리아',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55759252',
+   note:'제약사업부문 품질보증 신입이에요. 잡코리아에도 같은 공고가 있어요.'},
+
+  {id:'j247',date:'2026-12-12',company:'(주)안국엔지니어링',short:'안국엔지니어링',role:'품질 KFI 인증 담당자',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50488129',
+   note:'KFI 인증 업무예요. 같은 회사 원자력 품질보증 공고와는 별도 공고예요.'},
+
+  {id:'j248',date:'2027-01-04',company:'유성정밀',short:'유성정밀',role:'품질관리원(경리 겸임)',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'부천시 원미구',area:'부천',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763863',
+   note:'경리사무원과 품질관리원을 함께 모집해요.'},
+
+  {id:'j249',date:'2026-12-20',company:'반석써치(주)',short:'반석써치',role:'변압기 설계·생산·품질관리',
+   exp:'경력 7~25년',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55763578',
+   note:'변압기 설계·생산·품질관리 중 담당 업무를 정해 뽑아요. 헤드헌팅 공고예요.'},
+
+  {id:'j250',date:'2027-01-30',company:'제이와이써키트',short:'제이와이써키트',role:'PCB 생산관리·품질관리·CAM',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50489153',
+   note:'생산관리·품질관리·사양관리(CAM) 중 경력자를 모집해요.'},
+
+  {id:'j251',date:'2027-01-04',company:'이맥스테크㈜',short:'이맥스테크',role:'자동차 검사구 3차원 측정원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시',area:'안산',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50486786',
+   note:'자동차 검사구 3차원 측정 업무예요.'},
+
+  {id:'j252',date:'2027-01-03',company:'(주)누리코렌스텍',short:'누리코렌스텍',role:'자동차 차체부품 품질관리',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55753739',
+   note:'프레스·용접 차체부품 품질관리예요.'},
+
+  {id:'j253',date:'2027-01-03',company:'(주)어브코스뷰티',short:'어브코스뷰티',role:'화장품공장 생산PM·품질QC·물류관리',
+   exp:'신입',type:'fresh',fit:['new'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55755661',
+   note:'생산PM·품질QC·물류관리를 함께 맡는 공고예요.'}
 ];
 
 var ALWAYS = [
@@ -1632,7 +1674,7 @@ function renderResult(){
 }
 
 /* ================= 렌더: 달력 ================= */
-var CAL_START = '2026-12-05', CAL_END = '2027-02-28';
+var CAL_START = '2026-12-06', CAL_END = '2027-02-28';
 function calCells(){
   var out = [], cur = dt(CAL_START), end = dt(CAL_END);
   while (cur <= end){ out.push(isoOf(cur)); cur = new Date(cur.getTime() + 86400000); }
