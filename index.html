@@ -289,7 +289,7 @@
       <div class="mark" aria-hidden="true">💼</div>
       <div>
         <h1>경기권 품질관리 정규직 채용 달력</h1>
-        <div class="sub">2026년 12월 11일(금) 기준 · 정규직만(계약직 제외) · 매일 09:30 자동 점검</div>
+        <div class="sub">2026년 12월 12일(토) 기준 · 정규직만(계약직 제외) · 매일 09:30 자동 점검</div>
       </div>
     </div>
     <div class="pill-live"><span class="dot-live"></span> <span id="stPill">오늘 마감 2건</span></div>
@@ -341,9 +341,9 @@
   </section>
 
   <footer>
-    <b>2026-12-11 09:50 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
-    이번 회차에 <b>신규 51건</b>(마감 46건·상시 5건)을 추가했어요 — 사람인 46건, 잡코리아 5건. 🆕 표시가 이번에 새로 담은 공고예요.<br>
-    12/10 마감 2건(에이디켐테크·탑커리어)과 원문 마감일이 12/10으로 내려간 삼산에스엘씨, 잡코리아에서 마감된 안국엔지니어링 KFI 공고까지 4건을 정리했어요. · 안국엔지니어링 원자력 품질보증은 마감이 12/11로 하루 앞당겨졌어요. · 날짜·마감 시각은 조회 시점 기준이라, 지원 전에 원문에서 한 번 더 확인해 주세요. · 지원 완료 체크는 이 브라우저에만 저장됩니다.
+    <b>2026-12-12 09:50 KST</b> 사람인·잡코리아·원티드·기업 채용 홈페이지에서 확인한 정규직 공고만 담았어요.<br>
+    이번 회차에 <b>신규 43건</b>(마감 38건·상시 5건)을 추가했어요 — 사람인 41건, 잡코리아 2건. 🆕 표시가 이번에 새로 담은 공고예요.<br>
+    원문 마감이 12/11로 끝난 에이치알포유 엘리베이터 품질관리와, 잡코리아에서 마감된 푸드코아 공고까지 2건을 정리했어요. · 안국엔지니어링·에프엔에스·세미산업은 같은 포지션이 새 마감일로 다시 접수 중이에요. · 날짜·마감 시각은 조회 시점 기준이라, 지원 전에 원문에서 한 번 더 확인해 주세요. · 지원 완료 체크는 이 브라우저에만 저장됩니다.
   </footer>
 </div>
 
@@ -358,32 +358,13 @@
 'use strict';
 
 /* ================= 데이터 ================= */
-var BASE = '2026-12-11';
+var BASE = '2026-12-12';
 
 var JOBS = [
-  {id:'j206',date:'2026-12-11',company:'에이치알포유(주)',short:'에이치알포유',role:'엘리베이터 품질관리(팀장/팀원)',
-   exp:'경력 4~20년',type:'exp',fit:['mid'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55758966',
-   note:'헤드헌팅 공고예요.'},
-
-  {id:'j211',date:'2026-12-11',company:'(주)안국엔지니어링',short:'안국엔지니어링',role:'원자력 품질보증 담당',
-   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55757733'},
-
-  {id:'j336',date:'2026-12-11',company:'(주)에프엔에스',short:'에프엔에스',role:'[삼성/SKHynix/TSMC 1차 협력사] 품질 (경력)',
-   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'용인시 기흥구',area:'용인',time:'23:59',src:'사람인·원티드',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55633673',
-   note:'같은 직무가 55687813(12/26 마감)으로도 접수 중이에요.'},
-
   {id:'j13',date:'2026-12-12',company:'회명정보통신㈜',short:'회명정보',role:'철도차량 부품 품질관리(품질팀장)',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'군포시',area:'군포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55553196',
    note:'품질팀장 직급 공고인데 경력무관으로 게시돼 있어요.'},
-
-  {id:'j273',date:'2026-12-12',company:'세미산업(주)',short:'세미산업',role:'품질관리 및 출하 성적서 담당',
-   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55730208',
-   note:'12/02 마감으로 정리했던 공고인데 12/12 마감으로 다시 접수 중이에요.'},
 
   {id:'j100',date:'2026-12-13',company:'삼천당제약(주)',short:'삼천당제약',role:'품질관리(QC) 신입·경력',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
@@ -499,8 +480,7 @@ var JOBS = [
   {id:'j480',date:'2026-12-16',company:'탑커리어인사이트',short:'탑커리어',role:'하이닉스 협력사 반도체장비 품질',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'용인시 기흥구',area:'용인',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813498',
-   note:'12/10 마감됐던 같은 포지션이 12/16 마감으로 다시 올라왔어요. 헤드헌팅 공고이고, 지원 전 근무기업을 확인하세요.',
-   isnew:true},
+   note:'12/10 마감됐던 같은 포지션이 12/16 마감으로 다시 올라왔어요. 헤드헌팅 공고이고, 지원 전 근무기업을 확인하세요.'},
 
   {id:'j53',date:'2026-12-16',company:'(주)셀트라존',short:'셀트라존',role:'품질관리 부문 경력직',
    exp:'경력',type:'exp',fit:['mid'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
@@ -573,6 +553,11 @@ var JOBS = [
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55340061'},
 
+  {id:'j211',date:'2026-12-19',company:'(주)안국엔지니어링',short:'안국엔지니어링',role:'원자력 품질보증 담당',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55814395',
+   note:'12/11 마감 뒤 같은 포지션이 12/19 마감으로 다시 접수 중이에요.'},
+
   {id:'j283',date:'2026-12-19',company:'윤지양행(주)',short:'윤지양행',role:'품질관리부 사원',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'오산시',area:'오산',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55768697'},
@@ -629,18 +614,20 @@ var JOBS = [
   {id:'j463',date:'2026-12-20',company:'(주)투비파트너즈',short:'투비파트너즈',role:'제약 3PL 물류기업 품질경영팀장',
    exp:'경력 15년↑',type:'exp',fit:['exp5'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809031',
-   note:'팀장급이에요.',
-   isnew:true},
+   note:'팀장급이에요.'},
 
   {id:'j464',date:'2026-12-20',company:'(주)케이엘티',short:'케이엘티',role:'품질보증(QA) 경력자',
    exp:'경력 4~15년',type:'exp',fit:['mid','exp5'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806088',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806088'},
 
   {id:'j487',date:'2026-12-20',company:'현대케피코',short:'현대케피코',role:'[일반직] SMT 품질관리 경력 수시채용',
    exp:'경력',type:'exp',fit:['mid'],loc:'군포시 당정동',area:'군포',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50519154',
-   note:'홈페이지 지원이에요. 2027 신입 품질보증 공고(55766669)와는 별도예요.',
+   note:'홈페이지 지원이에요. 2027 신입 품질보증 공고(55766669)와는 별도예요.'},
+
+  {id:'j499',date:'2026-12-20',company:'(주)진양코퍼레이션',short:'진양코퍼레이션',role:'자동차부품 품질보증팀 담당자',
+   exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'의정부시',area:'의정부',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820165',
    isnew:true},
 
   {id:'j59',date:'2026-12-20',company:'(주)오제이씨커머스 안산공장',short:'오제이씨',role:'품질팀 관리자',
@@ -701,8 +688,7 @@ var JOBS = [
   {id:'j489',date:'2026-12-21',company:'㈜PN풍년',short:'PN풍년',role:'안산본사 품질관리(사원·대리급)',
    exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50493066',
-   note:'12/07에 다시 올라온 재공고예요.',
-   isnew:true},
+   note:'12/07에 다시 올라온 재공고예요.'},
 
   {id:'j321',date:'2026-12-22',company:'한스컨설팅',short:'한스컨설팅',role:'용인 반도체·디스플레이장비사 품질관리 대리~과장',
    exp:'경력 5~10년',type:'exp',fit:['exp5'],loc:'용인시 기흥구',area:'용인',time:'23:59',src:'사람인',
@@ -745,8 +731,7 @@ var JOBS = [
   {id:'j467',date:'2026-12-23',company:'(주)쎄믹스',short:'쎄믹스',role:'품질본부 양산개발(전장제어)',
    exp:'경력 3~10년',type:'exp',fit:['mid'],loc:'광주시',area:'광주',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810366',
-   note:'정규직·계약직을 함께 모집해요. 양산개발 직무예요.',
-   isnew:true},
+   note:'정규직·계약직을 함께 모집해요. 양산개발 직무예요.'},
 
   {id:'j22',date:'2026-12-24',company:'㈜스카이칩스',short:'스카이칩스',role:'반도체 IC 품질 및 공정 관리',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'경기(수원)·경기 외 1',area:'경기',time:'23:59',src:'잡코리아',
@@ -785,6 +770,12 @@ var JOBS = [
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55796490',
    note:'부문별 채용이에요. 품질 부문 여부를 원문에서 확인하세요.'},
 
+  {id:'j505',date:'2026-12-24',company:'(주)네오테크',short:'네오테크',role:'품질 및 연구소',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'용인시 처인구',area:'용인',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818372',
+   note:'정규직·계약직을 함께 모집해요. 지원 전 정규직 트랙을 확인하세요.',
+   isnew:true},
+
   {id:'j383',date:'2026-12-25',company:'일정프리시모(주)',short:'일정프리시모',role:'자동차부품 품질관리 경력직',
    exp:'경력 3~5년',type:'exp',fit:['mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인·잡코리아',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55792625',
@@ -798,13 +789,17 @@ var JOBS = [
   {id:'j459',date:'2026-12-25',company:'(주)커리어앤스카우트',short:'커리어앤스카우트',role:'국내 플랜트 설비사 품질관리(관리자급)',
    exp:'경력 15년↑',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805385',
-   note:'서치펌(헤드헌팅) 공고예요.',
-   isnew:true},
+   note:'서치펌(헤드헌팅) 공고예요.'},
 
   {id:'j465',date:'2026-12-25',company:'(주)코어피플',short:'코어피플',role:'품질보증 7년 이상',
    exp:'경력 7년↑',type:'exp',fit:['exp5'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805507',
-   note:'서치펌(헤드헌팅) 공고예요.',
+   note:'서치펌(헤드헌팅) 공고예요.'},
+
+  {id:'j502',date:'2026-12-25',company:'에스에프인촌(주)',short:'에스에프인촌',role:'[중국어] 품질엔지니어 (중국 디스플레이사 한국지사)',
+   exp:'경력 10년↓',type:'exp',fit:['mid'],loc:'성남시 분당구',area:'성남',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819562',
+   note:'중국어 가능자가 필요해요.',
    isnew:true},
 
   {id:'j23',date:'2026-12-26',company:'에어퍼스트',short:'에어퍼스트',role:'품질관리부 QA specialist',
@@ -835,8 +830,7 @@ var JOBS = [
   {id:'j458',date:'2026-12-27',company:'(주)삼기',short:'삼기',role:'일반직·기술직군 신입·경력(품질 포함)',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805535',
-   note:'부문별 채용이라 품질 직무 여부를 원문에서 확인하세요.',
-   isnew:true},
+   note:'부문별 채용이라 품질 직무 여부를 원문에서 확인하세요.'},
 
   {id:'j27',date:'2026-12-30',company:'금강쿼츠㈜',short:'금강쿼츠',role:'공정 품질관리 담당자',
    exp:'경력',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
@@ -894,10 +888,6 @@ var JOBS = [
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55747463',
    note:'채용대행 공고예요. 실제 입사 회사와 정규직 조건을 원문에서 확인하세요.'},
-
-  {id:'j169',date:'2026-12-31',company:'(주)푸드코아',short:'푸드코아',role:'품질관리팀',
-   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'안성시',area:'안성',time:'23:59',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50481721'},
 
   {id:'j170',date:'2026-12-31',company:'파워피플컨설팅',short:'파워피플',role:'환경플랜트 품질관리(사원·대리)',
    exp:'경력 2~5년',type:'exp',fit:['mid'],loc:'의왕시',area:'의왕',time:'23:59',src:'사람인',
@@ -1029,24 +1019,38 @@ var JOBS = [
   {id:'j452',date:'2026-12-31',company:'(주)율촌',short:'율촌',role:'품질팀 UT시편 검사원',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806892',
-   note:'시급 11,000원, 비파괴(UT) 시편 검사 업무예요.',
-   isnew:true},
+   note:'시급 11,000원, 비파괴(UT) 시편 검사 업무예요.'},
 
   {id:'j471',date:'2026-12-31',company:'(주)한창이지엠',short:'한창이지엠',role:'품질팀',
    exp:'경력 1~7년',type:'exp',fit:['mid'],loc:'안성·용인·평택·화성',area:'안성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804263',
-   note:'경기 여러 사업장과 충남(천안·아산)을 함께 모집해요.',
-   isnew:true},
+   note:'경기 여러 사업장과 충남(천안·아산)을 함께 모집해요.'},
 
   {id:'j477',date:'2026-12-31',company:'유니팩',short:'유니팩',role:'화장품 품질관리 신입',
    exp:'신입',type:'fresh',fit:['new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813736',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813736'},
 
   {id:'j484',date:'2026-12-31',company:'에이치알제이(HRJ)',short:'HRJ',role:'코스피 제약 계열 물류사 품질경영팀장',
    exp:'경력 13년↑',type:'exp',fit:['exp5'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808386',
-   note:'팀장급, 헤드헌팅 공고예요.',
+   note:'팀장급, 헤드헌팅 공고예요.'},
+
+  {id:'j511',date:'2026-12-31',company:'(주)나진',short:'나진',role:'품질/개발 과장급',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816875',
+   note:'연봉 4,000만원.',
+   isnew:true},
+
+  {id:'j512',date:'2026-12-31',company:'(주)나진',short:'나진',role:'품질검사원 (품질/개발 사원)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816864',
+   note:'연봉 3,600만원.',
+   isnew:true},
+
+  {id:'j524',date:'2026-12-31',company:'유진기공산업(주)',short:'유진기공산업',role:'각 부문 신입·경력 (철도차량 부품, 품질 포함)',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817444',
+   note:'부문별 채용이라 품질 부문 여부를 원문에서 확인하세요.',
    isnew:true},
 
   {id:'j65',date:'2026-12-31',company:'지성알미늄(주)',short:'지성알미늄',role:'품질관리',
@@ -1932,8 +1936,7 @@ var JOBS = [
   {id:'j446',date:'2027-01-08',company:'(주)니코메디칼',short:'니코메디칼',role:'화장품 품질보증(QA)',
    exp:'경력 5~8년',type:'exp',fit:['exp5'],loc:'광주시',area:'광주',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809286',
-   note:'품질경영팀 품질관리 공고(55797672)와는 별도 모집이에요.',
-   isnew:true},
+   note:'품질경영팀 품질관리 공고(55797672)와는 별도 모집이에요.'},
 
   {id:'j385',date:'2027-01-09',company:'(주)갑우문화사',short:'갑우문화사',role:'패키지사업부 품질관리 책임자',
    exp:'경력 10년↑',type:'exp',fit:['exp5'],loc:'파주시',area:'파주',time:'23:59',src:'사람인·잡코리아',
@@ -1978,127 +1981,120 @@ var JOBS = [
   {id:'j444',date:'2027-01-09',company:'(주)이니바이오',short:'이니바이오',role:'[GC녹십자그룹 가족사] QA(밸리데이션)',
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'부천시',area:'부천',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55810416',
-   note:'밸리데이션(QA) 업무 중심이에요.',
-   isnew:true},
+   note:'밸리데이션(QA) 업무 중심이에요.'},
 
   {id:'j445',date:'2027-01-09',company:'(주)엠엑스앤',short:'엠엑스앤',role:'품질보증 경력사원(사원·대리)',
    exp:'경력 2~5년',type:'exp',fit:['mid'],loc:'수원시 권선구',area:'수원',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809997',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809997'},
 
   {id:'j447',date:'2027-01-09',company:'유신물산(주)',short:'유신물산',role:'개발·품질관리',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809268',
-   note:'개발과 품질관리를 함께 맡아요. 연봉 3,500만원.',
-   isnew:true},
+   note:'개발과 품질관리를 함께 맡아요. 연봉 3,500만원.'},
 
   {id:'j448',date:'2027-01-09',company:'(주)에프앤비네트웍스',short:'에프앤비네트웍스',role:'전자부품 품질 사원(주간 고정)',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 동탄구',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808354',
-   note:'주간 고정근무, 통근버스 운행.',
-   isnew:true},
+   note:'주간 고정근무, 통근버스 운행.'},
 
   {id:'j449',date:'2027-01-09',company:'포트로닉(주)',short:'포트로닉',role:'방산용 EO카메라 품질관리',
    exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808092',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808092'},
 
   {id:'j450',date:'2027-01-09',company:'세진엔지니어링',short:'세진엔지니어링',role:'품질보증팀 사원',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807653',
-   note:'정규직·계약직을 함께 모집해요. 지원 전 고용형태를 확인하세요.',
-   isnew:true},
+   note:'정규직·계약직을 함께 모집해요. 지원 전 고용형태를 확인하세요.'},
 
   {id:'j451',date:'2027-01-09',company:'(주)탑런콜드체인솔루션',short:'탑런콜드체인',role:'품질팀 QC/QA 신규·경력',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807421',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807421'},
 
   {id:'j453',date:'2027-01-09',company:'(주)에치에프알',short:'에치에프알',role:'[HFR] Radio장비 품질·생산 관리',
    exp:'경력 2~5년',type:'exp',fit:['mid'],loc:'안양시 만안구',area:'안양',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806886',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806886'},
 
   {id:'j454',date:'2027-01-09',company:'부성정밀(주)',short:'부성정밀',role:'금속가공 QC 담당자',
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806423',
-   note:'연봉 4,500만원.',
-   isnew:true},
+   note:'연봉 4,500만원.'},
 
   {id:'j455',date:'2027-01-09',company:'삼익산업(주)',short:'삼익산업',role:'자동차 전장 품질보증팀(품질관리)',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'수원시 권선구',area:'수원',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806360',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806360'},
 
   {id:'j456',date:'2027-01-09',company:'극동일렉트릭(주)',short:'극동일렉트릭',role:'품질팀 경력직·업무지원 사무직',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806111',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806111'},
 
   {id:'j457',date:'2027-01-09',company:'라인테크놀러지(주)',short:'라인테크놀러지',role:'품질경영부 정규직',
    exp:'경력 7~10년',type:'exp',fit:['exp5'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806041',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55806041'},
 
   {id:'j461',date:'2027-01-09',company:'(주)카스',short:'카스',role:'품질관리팀 팀원',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'양주시',area:'양주',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804217',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804217'},
 
   {id:'j462',date:'2027-01-09',company:'(주)인트로바이오파마',short:'인트로바이오',role:'제약 품질보증팀(QA)',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803671',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803671'},
 
   {id:'j466',date:'2027-01-09',company:'에이치알포유(주)',short:'에이치알포유',role:'광통신 부품사 품질경영(QM) 담당자',
    exp:'경력 3~8년',type:'exp',fit:['mid'],loc:'성남시 분당구',area:'성남',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805123',
-   note:'헤드헌팅 공고예요.',
-   isnew:true},
+   note:'헤드헌팅 공고예요.'},
 
   {id:'j468',date:'2027-01-09',company:'대양테크',short:'대양테크',role:'반도체·PCB 장비 검수·품질관리',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809338',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809338'},
 
   {id:'j469',date:'2027-01-09',company:'(주)테크온',short:'테크온',role:'화성공장 부문별 신입·경력(품질 포함)',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805857',
-   note:'부문별 채용이라 품질 직무 여부를 원문에서 확인하세요.',
-   isnew:true},
+   note:'부문별 채용이라 품질 직무 여부를 원문에서 확인하세요.'},
 
   {id:'j470',date:'2027-01-09',company:'모스전자',short:'모스전자',role:'[가전] 품질관리(차장·부장급)',
    exp:'경력 5~7년',type:'exp',fit:['exp5'],loc:'군포시',area:'군포',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804782',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804782'},
 
   {id:'j472',date:'2027-01-09',company:'(주)선영엠아이피',short:'선영엠아이피',role:'자동차부품 품질관리',
    exp:'경력 3~10년',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804202',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804202'},
 
   {id:'j473',date:'2027-01-09',company:'(주)화인',short:'화인',role:'품질팀 경력자',
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803278',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803278'},
 
   {id:'j481',date:'2027-01-09',company:'(주)스킨팜',short:'스킨팜',role:'품질관리 과장급',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809005',
-   note:'대리급 공고(55808998)와 함께 모집해요.',
-   isnew:true},
+   note:'대리급 공고(55808998)와 함께 모집해요.'},
 
   {id:'j482',date:'2027-01-09',company:'(주)스킨팜',short:'스킨팜',role:'품질관리 대리급',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55808998',
-   note:'과장급 공고(55809005)와 함께 모집해요.',
-   isnew:true},
+   note:'과장급 공고(55809005)와 함께 모집해요.'},
 
   {id:'j483',date:'2027-01-09',company:'(주)백그라운드',short:'백그라운드',role:'외국계 반도체사 Customer Quality Engineer',
    exp:'경력 6~20년',type:'exp',fit:['exp5'],loc:'수원시 영통구',area:'수원',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805014',
-   note:'서치펌(헤드헌팅) 공고예요. 고객 품질 대응(CQE) 포지션.',
+   note:'서치펌(헤드헌팅) 공고예요. 고객 품질 대응(CQE) 포지션.'},
+
+  {id:'j525',date:'2027-01-09',company:'(주)에스에스티',short:'에스에스티',role:'각 부문별 채용 (품질 포함)',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안양시 동안구',area:'안양',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807202',
+   note:'부문별 채용이라 품질 부문 여부를 원문에서 확인하세요.',
    isnew:true},
+
+  {id:'j273',date:'2027-01-10',company:'세미산업(주)',short:'세미산업',role:'품질관리 및 출하 성적서 담당',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819184',
+   note:'12/12 마감으로 접수 중이던 공고가 01/10 마감으로 다시 올라왔어요.'},
+
+  {id:'j336',date:'2027-01-10',company:'(주)에프엔에스',short:'에프엔에스',role:'[삼성/SKHynix/TSMC 1차 협력사] 품질 (경력)',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'용인시 기흥구',area:'용인',time:'23:59',src:'사람인·원티드',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817803',
+   note:'12/11 마감 뒤 01/10 마감으로 다시 접수 중이에요(55687813은 12/26 마감).'},
 
   {id:'j435',date:'2027-01-10',company:'주신전자',short:'주신전자',role:'품질관리·고객사 품질대응',
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'시흥시',area:'시흥',time:'23:59',src:'잡코리아',
@@ -2120,41 +2116,152 @@ var JOBS = [
   {id:'j474',date:'2027-01-10',company:'㈜에이치케이',short:'에이치케이',role:'QA팀 인원',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813947',
-   note:'품질관리부 검사원 공고(잡코리아 50501511)와는 별도 모집이에요.',
-   isnew:true},
+   note:'품질관리부 검사원 공고(잡코리아 50501511)와는 별도 모집이에요.'},
 
   {id:'j476',date:'2027-01-10',company:'(주)고원금속',short:'고원금속',role:'품질경영팀 공정검사원',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813833',
-   note:'최종검사원 공고(55782444)와는 별도 모집이에요.',
-   isnew:true},
+   note:'최종검사원 공고(55782444)와는 별도 모집이에요.'},
 
   {id:'j478',date:'2027-01-10',company:'신한티엠(주)',short:'신한티엠',role:'2공장 생산·품질관리 신입·경력',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813669',
-   note:'월급 280만원.',
-   isnew:true},
+   note:'월급 280만원.'},
 
   {id:'j479',date:'2027-01-10',company:'(주)이엠넥스',short:'이엠넥스',role:'품질 경력',
    exp:'경력 5~15년',type:'exp',fit:['exp5'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813592',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813592'},
 
   {id:'j485',date:'2027-01-10',company:'조이슨세이프티시스템스코리아㈜',short:'조이슨',role:'품질보증(PQA팀) 경력직',
    exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'화성시 장안면',area:'화성',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50521080',
-   note:'글로벌 외국계 기업이에요.',
-   isnew:true},
+   note:'글로벌 외국계 기업이에요.'},
 
   {id:'j486',date:'2027-01-10',company:'즐거운회사',short:'즐거운회사',role:'품질관리(팀장급)',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'화성시 정남면',area:'화성',time:'23:59',src:'잡코리아',
-   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50522284',
-   isnew:true},
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50522284'},
 
   {id:'j488',date:'2027-01-10',company:'㈜디케이화인케미칼',short:'디케이화인',role:'품질관리팀 QC 담당',
    exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'화성시 양감면',area:'화성',time:'23:59',src:'잡코리아',
    url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50517653',
-   note:'3개월 수습 후 정직원 전환 검토예요.',
+   note:'3개월 수습 후 정직원 전환 검토예요.'},
+
+  {id:'j490',date:'2027-01-10',company:'엘티씨에이엠(주)',short:'엘티씨에이엠',role:'품질기술팀 (반도체·디스플레이 소재)',
+   exp:'경력 8~12년',type:'exp',fit:['exp5'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820914',
+   isnew:true},
+
+  {id:'j491',date:'2027-01-10',company:'(주)아이씨에스',short:'아이씨에스',role:'품질(QC·QA) 담당',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820868',
+   isnew:true},
+
+  {id:'j492',date:'2027-01-10',company:'(주)일신밸브',short:'일신밸브',role:'품질보증담당',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820568',
+   note:'주간근무예요.',
+   isnew:true},
+
+  {id:'j493',date:'2027-01-10',company:'주)아테코',short:'아테코',role:'자동차부품(전기조립) 품질 경력직',
+   exp:'경력 5~10년',type:'exp',fit:['exp5'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820427',
+   isnew:true},
+
+  {id:'j494',date:'2027-01-10',company:'(주)전오',short:'전오',role:'전기부품 품질관리·보증 담당자',
+   exp:'경력 1~5년',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',time:'23:59',src:'사람인·잡코리아',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820423',
+   note:'잡코리아에도 같은 공고가 있어요.',
+   isnew:true},
+
+  {id:'j498',date:'2027-01-10',company:'(주)신광엠앤피',short:'신광엠앤피',role:'품질관리 사원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'부천시 오정구',area:'부천',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820299',
+   isnew:true},
+
+  {id:'j500',date:'2027-01-10',company:'(주)지원테크',short:'지원테크',role:'품질관리(하네스) 경력',
+   exp:'경력 5~20년',type:'exp',fit:['exp5'],loc:'군포시',area:'군포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819998',
+   note:'잡코리아에는 품질관리자(QA·QC) 공고가 따로 있어요(경력 3년↑, 2027-01-11 마감).',
+   isnew:true},
+
+  {id:'j503',date:'2027-01-10',company:'(주)팩토리',short:'팩토리',role:'자동차부품 품질관리 경력',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819054',
+   isnew:true},
+
+  {id:'j504',date:'2027-01-10',company:'(주)브이피시스템',short:'브이피시스템',role:'품질검사원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818727',
+   isnew:true},
+
+  {id:'j506',date:'2027-01-10',company:'(주)푸드코아',short:'푸드코아',role:'품질관리팀 팀원 (미생물검사원)',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'안성시',area:'안성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818139',
+   note:'잡코리아 공고는 마감됐고, 같은 팀이 사람인에서 다시 접수 중이에요.',
+   isnew:true},
+
+  {id:'j507',date:'2027-01-10',company:'(주)에스케이에이어드벤스드',short:'SK에이어드벤스드',role:'금속 제품 품질관리(QC/QA)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55818027',
+   isnew:true},
+
+  {id:'j508',date:'2027-01-10',company:'(주)데이드림',short:'데이드림',role:'베이커리 품질관리 담당자',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안양시 동안구',area:'안양',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817917',
+   isnew:true},
+
+  {id:'j509',date:'2027-01-10',company:'맥스플러스이엔지(주)',short:'맥스플러스이엔지',role:'품질검사원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55817424',
+   isnew:true},
+
+  {id:'j510',date:'2027-01-10',company:'엔비에스티 주식회사',short:'엔비에스티',role:'라벨·단상자 품질 검수팀',
+   exp:'경력 1년↑',type:'exp',fit:['mid'],loc:'평택시',area:'평택',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816987',
+   isnew:true},
+
+  {id:'j513',date:'2027-01-10',company:'(주)대경정밀공업',short:'대경정밀공업',role:'품질관리 제품측정원(3차원측정)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816807',
+   note:'시급 10,320원, 3차원측정 업무예요.',
+   isnew:true},
+
+  {id:'j514',date:'2027-01-10',company:'(주)정선레미콘',short:'정선레미콘',role:'레미콘 품질관리 신입·경력',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'안양시 동안구',area:'안양',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816800',
+   note:'연봉 3,400만원.',
+   isnew:true},
+
+  {id:'j516',date:'2027-01-10',company:'디엠티 주식회사',short:'디엠티',role:'MCT 가공 품질관리 검사원',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816638',
+   isnew:true},
+
+  {id:'j519',date:'2027-01-10',company:'유트로닉스(주)',short:'유트로닉스',role:'FPCB 품질팀 측정검사',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안산시 단원구',area:'안산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816182',
+   isnew:true},
+
+  {id:'j520',date:'2027-01-10',company:'엘씨스퀘어(주)',short:'엘씨스퀘어',role:'QC엔지니어(품질관리) 경력',
+   exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'화성시',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815721',
+   note:'주간근무예요.',
+   isnew:true},
+
+  {id:'j522',date:'2027-01-10',company:'(주)스타메드',short:'스타메드',role:'품질 고객불만·Vigilance 관리 (의료기기)',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'고양시 일산동구',area:'고양',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55809364',
+   isnew:true},
+
+  {id:'j523',date:'2027-01-10',company:'(주)제이티',short:'제이티',role:'26년 하반기 각 부문별 정규직 (품질 포함)',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시 동탄구',area:'화성',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807711',
+   note:'부문별 채용이라 품질 부문 여부를 원문에서 확인하세요.',
+   isnew:true},
+
+  {id:'j526',date:'2027-01-11',company:'㈜블루워시',short:'블루워시',role:'품질관리팀 팀장',
+   exp:'경력',type:'exp',fit:['mid'],loc:'포천시',area:'포천',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50525795',
    isnew:true},
 
   {id:'j338',date:'2027-01-15',company:'㈜티엔젠',short:'티엔젠',role:'품질관리 및 품질보증(QC/QA)',
@@ -2175,6 +2282,12 @@ var JOBS = [
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'이천시',area:'이천',time:'23:59',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55781664',
    note:'SK하이닉스 이천 사업장에서 SQA 운영을 맡는 포지션이에요.'},
+
+  {id:'j527',date:'2027-01-29',company:'비에스홀딩스',short:'비에스홀딩스',role:'식품 품질관리(QC) 팀원',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'여주시',area:'여주',time:'23:59',src:'잡코리아',
+   url:'https://www.jobkorea.co.kr/Recruit/GI_Read/50528395',
+   note:'연봉 3,300만원.',
+   isnew:true},
 
   {id:'j154',date:'2027-01-30',company:'에스엔유티씨엔티',short:'에스엔유',role:'수배전 QC업무 팀장',
    exp:'경력 5년↑',type:'exp',fit:['exp5'],loc:'화성시',area:'화성',time:'23:59',src:'잡코리아',
@@ -2362,12 +2475,53 @@ var JOBS = [
 
   {id:'j460',date:'2027-02-08',company:'(주)휘일 화성공장',short:'휘일',role:'품질관리 신입·경력',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시 만세구',area:'화성',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804468',
-   isnew:true},
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55804468'},
 
   {id:'j475',date:'2027-02-09',company:'한신전선(주)',short:'한신전선',role:'품질검사 담당자',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
-   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813944',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813944'},
+
+  {id:'j495',date:'2027-02-09',company:'(주)글로펙스',short:'글로펙스',role:'[오산] 의료기기 QC 담당',
+   exp:'경력',type:'exp',fit:['mid'],loc:'오산시',area:'오산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820419',
+   isnew:true},
+
+  {id:'j496',date:'2027-02-09',company:'(주)글로펙스',short:'글로펙스',role:'의료기기(필러) 인허가·품질관리·보증(RA/QA/QC) 팀장·팀원',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'오산시',area:'오산',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820408',
+   note:'인허가(RA) 업무가 함께 있는 공고예요.',
+   isnew:true},
+
+  {id:'j497',date:'2027-02-09',company:'(주)창성시트',short:'창성시트',role:'품질보증팀 (파주·청주)',
+   exp:'신입',type:'fresh',fit:['new'],loc:'파주시',area:'파주',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55820315',
+   note:'파주·청주 사업장을 함께 모집해요.',
+   isnew:true},
+
+  {id:'j501',date:'2027-02-09',company:'(주)오션스인터내셔널',short:'오션스인터내셔널',role:'화장품 품질(QAC) 신입',
+   exp:'신입',type:'fresh',fit:['new'],loc:'시흥시',area:'시흥',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819602',
+   isnew:true},
+
+  {id:'j515',date:'2027-02-09',company:'(주)빅솔바이오',short:'빅솔바이오',role:'원료의약품 QC 담당 (팀장급)',
+   exp:'경력 5~10년',type:'exp',fit:['exp5'],loc:'군포시',area:'군포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816678',
+   isnew:true},
+
+  {id:'j517',date:'2027-02-09',company:'아이삭(주)',short:'아이삭',role:'식품가공 품질관리자',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'김포시',area:'김포',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816618',
+   isnew:true},
+
+  {id:'j518',date:'2027-02-09',company:'(주)영신피앤엘',short:'영신피앤엘',role:'라벨인쇄 품질관리 신입·경력',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'하남시',area:'하남',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816376',
+   isnew:true},
+
+  {id:'j521',date:'2027-02-09',company:'(주)동영',short:'동영',role:'유압부품 가공 품질관리 경력',
+   exp:'경력 3년↑',type:'exp',fit:['mid'],loc:'부천시',area:'부천',time:'23:59',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815701',
+   note:'연봉 3,600만원.',
    isnew:true}
 ];
 
@@ -2698,31 +2852,52 @@ var ALWAYS = [
   {id:'a269',company:'시스킨코리아(주)',short:'시스킨코리아',role:'화장품 제조 품질관리',
    exp:'경력무관',type:'any',fit:['mid','new'],loc:'부천시',area:'부천',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807699',
-   note:'채용 시 마감이에요.',
-   isnew:true},
+   note:'채용 시 마감이에요.'},
 
   {id:'a270',company:'(주)텍슨',short:'텍슨',role:'[반도체 발안] 품질관리 담당(QC)',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55803977',
-   note:'채용 시 마감이에요.',
-   isnew:true},
+   note:'채용 시 마감이에요.'},
 
   {id:'a271',company:'대한광통신(주)',short:'대한광통신',role:'레이저 품질 엔지니어',
    exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'안산시 단원구',area:'안산',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55805919',
-   note:'채용 시 마감이에요.',
-   isnew:true},
+   note:'채용 시 마감이에요.'},
 
   {id:'a272',company:'(주)서치브레인',short:'서치브레인',role:'건강기능식품 품질관리보증 차석·팀장',
    exp:'경력 7년↑',type:'exp',fit:['exp5'],loc:'김포시',area:'김포',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55807595',
-   note:'서치펌(헤드헌팅) 공고예요. 채용 시 마감.',
-   isnew:true},
+   note:'서치펌(헤드헌팅) 공고예요. 채용 시 마감.'},
 
   {id:'a273',company:'주식회사유엔에이',short:'유엔에이',role:'화장품 품질관리팀',
    exp:'경력 2년↑',type:'exp',fit:['mid'],loc:'부천시 원미구',area:'부천',src:'사람인',
    url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55813819',
-   note:'채용 시 마감이에요.',
+   note:'채용 시 마감이에요.'},
+
+  {id:'a274',company:'(주)세리화장품',short:'세리화장품',role:'화장품 품질관리팀 사원',
+   exp:'신입',type:'fresh',fit:['new'],loc:'부천시',area:'부천',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819820',
+   isnew:true},
+
+  {id:'a275',company:'피에스엠피(주)',short:'피에스엠피',role:'반도체 장비 품질관리 경력',
+   exp:'경력 1~10년',type:'exp',fit:['exp5'],loc:'부천시 오정구',area:'부천',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55819776',
+   isnew:true},
+
+  {id:'a276',company:'(주)가온솔루션',short:'가온솔루션',role:'품질검사원 신입·경력',
+   exp:'신입·경력',type:'fresh',fit:['new','mid'],loc:'화성시',area:'화성',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816684',
+   isnew:true},
+
+  {id:'a277',company:'지아이피플랩',short:'지아이피플랩',role:'[중견 가구·조명] 품질경영 (전기 엔지니어)',
+   exp:'경력 7~20년',type:'exp',fit:['exp5'],loc:'이천시',area:'이천',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55816354',
+   note:'헤드헌팅 공고예요.',
+   isnew:true},
+
+  {id:'a278',company:'(주)이루팩',short:'이루팩',role:'품질관리팀 팀장·팀원 (화장품용기)',
+   exp:'경력무관',type:'any',fit:['mid','new'],loc:'화성시',area:'화성',src:'사람인',
+   url:'https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55815667',
    isnew:true}
 ];
 
